@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pageswell Privacy Policy (English): local subscription data, System Keychain credentials, RSS network requests, optional FreshRSS/Feedbin sync, and personal iCloud snapshots.">
+  <title>Privacy Policy · Pageswell</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="alternate" hreflang="zh-Hans" href="../zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="../zh-Hant/">
+  <link rel="alternate" hreflang="en" href="./">
+</head>
+<body>
+  <header class="site-head">
+    <div class="shell">
+      <a class="brand" href="./">Pageswell <small>页汐 · 頁汐</small></a>
+      <nav class="nav">
+        <a href="mailto:cnhuxun@gmail.com">Support</a>
+        <a href="../zh-Hans/" lang="zh-Hans">简体中文</a>
+        <a href="../zh-Hant/" lang="zh-Hant">繁體中文</a>
+        <a href="./" aria-current="page">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">Privacy Policy · English</div>
+      <h1>Privacy Policy</h1>
+      <p class="lead">We respect your control over your subscriptions, reading history, and account credentials. This policy explains how Pageswell handles information across local storage, RSS feed updates, optional remote sync services, and personal iCloud backups.</p>
+      <p class="meta">Effective date: December 4, 2026</p>
+    </section>
+
+    <article class="paper">
+      <div class="toc">
+        <strong>Contents</strong>
+        <ul>
+          <li><a href="#scope">1. Scope &amp; Core Principles</a></li>
+          <li><a href="#local">2. Local Storage &amp; Credential Protection</a></li>
+          <li><a href="#network">3. Feed Requests, HTTP Notice &amp; Remote Sync</a></li>
+          <li><a href="#web-assets">4. Local Rendering vs. External Web Content</a></li>
+          <li><a href="#icloud">5. Personal iCloud Snapshots &amp; Sharing</a></li>
+          <li><a href="#permissions">6. System Permissions &amp; On-Device Interfaces</a></li>
+          <li><a href="#retention">7. Data Controls, Cache &amp; Uninstallation</a></li>
+          <li><a href="#opensource">8. Open-Source Software &amp; Third Parties</a></li>
+          <li><a href="#contact">9. Contact &amp; Policy Updates</a></li>
+        </ul>
+      </div>
+
+      <h2 id="scope">1. Scope &amp; Core Principles</h2>
+      <p>This Privacy Policy applies to the <strong>Pageswell</strong> application (<code>页汐 - Pageswell</code> / <code>頁汐 - Pageswell</code>) for iPhone and iPad.</p>
+      <p><strong>No developer-operated analytics or tracking servers:</strong> Pageswell does not integrate third-party advertising SDKs, cross-app behavioral tracking, or third-party crash-reporting services, and the developer does not operate servers that collect your subscription lists or reading activity. Your reading data stays on your device by default, and network connections occur only when fetching feeds or media you subscribe to, syncing with remote reading services you configure, or creating manual snapshots in your personal iCloud Drive.</p>
+
+      <h2 id="local">2. Local On-Device Storage &amp; Credential Protection</h2>
+      <ul>
+        <li><strong>On-device reading data:</strong> Your feed subscriptions, folders, cached article titles and body text, read/unread/starred/read-later states, reading scroll positions, and appearance or typography preferences are stored locally on your device.</li>
+        <li><strong>System Keychain protection:</strong> When you connect an optional FreshRSS or Feedbin account, your login credentials and authentication tokens are saved in the iOS / iPadOS System Keychain rather than in plain-text settings files or iCloud database snapshots.</li>
+      </ul>
+
+      <h2 id="network">3. Feed Requests, HTTP Security Notice &amp; Remote Sync</h2>
+      <ul>
+        <li><strong>Direct connections to feed publishers and media hosts:</strong> Refreshing local feeds, loading inline article images on demand, or opening original web pages connects your device directly to the websites and image servers you choose. As part of standard internet communication, those servers receive your IP address, the requested URL, and basic client headers (such as operating system version, device category, and screen scale), governed by each website’s own privacy policy.</li>
+        <li><strong>Plain HTTP transport notice:</strong> For compatibility with older blogs and feeds that only offer plain HTTP addresses, Pageswell supports HTTP feed requests. Please note that <strong>plain HTTP requests lack transport encryption</strong> and may be observable or modifiable on untrusted networks; we recommend using HTTPS feed URLs whenever available.</li>
+        <li><strong>FreshRSS &amp; Feedbin sync (optional):</strong> Only when you explicitly add a self-hosted FreshRSS server or a Feedbin account does Pageswell exchange authentication credentials, subscription folders, and unread/starred states with that service. <strong>We strongly recommend configuring HTTPS for remote accounts</strong> to protect credentials and sync traffic in transit. Those external services handle data independently under their own terms and privacy policies.</li>
+      </ul>
+
+      <h2 id="web-assets">4. Local Rendering vs. External Web Content</h2>
+      <p>Pageswell bundles offline mathematical formula rendering resources (MathJax) and local HTML sanitization (DOMPurify) inside the app. Formatting article text and rendering formulas happen on your device without requesting external script CDNs.</p>
+      <p>However, remote images or media referenced inside articles, as well as external web pages you open in the built-in browser or Safari, connect directly to their respective external servers.</p>
+
+      <h2 id="icloud">5. Personal iCloud Snapshots &amp; User-Initiated Sharing</h2>
+      <ul>
+        <li><strong>Manual iCloud database snapshots:</strong> Only when you manually confirm creating an iCloud database snapshot under <em>Settings &gt; Data Management</em> does Pageswell export your saved subscription and article database as a standalone backup file to your personal iCloud Drive container without overwriting earlier backups.</li>
+        <li><strong>Snapshot scope &amp; restoration limits:</strong> Snapshots include saved subscriptions and cached articles only; they <strong>do not include</strong> Keychain login credentials, reading scroll position records, or general interface preferences. Launch restoration applies only to eligible local-only databases with no pending remote sync changes, while keeping a local rollback copy. iCloud storage and sync are governed by Apple’s privacy policy and your Apple Account settings.</li>
+        <li><strong>OPML &amp; sharing:</strong> Importing or exporting OPML subscription files, saving images to Photos, and sharing article links via the system share sheet run only when initiated by you.</li>
+      </ul>
+
+      <h2 id="permissions">6. System Permissions &amp; On-Device Interfaces</h2>
+      <ul>
+        <li><strong>Photo Library (Add Photos Only):</strong> Requested and used solely when you choose to save an image from an article to your Photo Library. Pageswell does not read existing photos from your library.</li>
+        <li><strong>Camera Permission Notice:</strong> The app’s system configuration currently includes a camera permission description, <strong>but Pageswell itself provides no photo capture, QR scanning, or video recording features</strong>. Whether viewing certain third-party web pages inside the built-in web view could ever trigger an iOS system camera prompt depends on external webpage content and remains unconfirmed across all third-party sites. Denying camera access in iOS Settings does not affect subscribing to feeds, syncing, or reading articles.</li>
+        <li><strong>On-device system interfaces:</strong> The app and its user-interface components access local preference storage, local file timestamps (to manage caches and display backup modification times), and system uptime intervals (to measure refresh durations) strictly on your device—never for cross-app tracking or fingerprinting.</li>
+      </ul>
+
+      <h2 id="retention">7. Data Management, Cache Clearing &amp; Uninstallation</h2>
+      <ul>
+        <li><strong>Removing remote accounts:</strong> Deleting a FreshRSS or Feedbin account inside Pageswell clears local credentials, cached articles, and pending sync changes on your device, without deleting your account or data on the remote server itself.</li>
+        <li><strong>Clearing cache:</strong> <em>Settings &gt; About &gt; Clear Cache</em> clears temporary webpage memory and disk caches in the built-in web view only; it does not delete your local subscription database, on-demand image caches, or backup files in your personal iCloud Drive.</li>
+        <li><strong>Uninstalling the app:</strong> Uninstalling Pageswell removes local app sandbox databases and caches from your device, <strong>but is not guaranteed to automatically remove credentials stored in the iOS System Keychain, and will not delete snapshot files saved in your personal iCloud Drive</strong>. If you want saved remote account credentials cleared immediately, please remove those accounts inside Pageswell before uninstalling; iCloud Drive snapshots can be managed or deleted in iOS / iPadOS iCloud Storage settings or the Files app.</li>
+      </ul>
+
+      <h2 id="opensource">8. Open-Source Software &amp; Third Parties</h2>
+      <p>Pageswell is a modified version of the open-source <a href="https://github.com/zsy78191/Rework-Reader" rel="noopener noreferrer"><code>Rework-Reader</code></a> project (retaining upstream notices including <code>Copyright (c) 2019 orzer</code>) and is distributed under the <strong>GNU General Public License v3.0 (GPLv3)</strong>; the upstream repository is not the corresponding source for Pageswell. Bundled open-source libraries do not transmit your reading content to their authors. Project links and license notices are available in the app under <em>Settings &gt; About &gt; Open-source Licenses</em>. The corresponding source download will be made available before public distribution of the app.</p>
+
+      <h2 id="contact">9. Contact &amp; Policy Updates</h2>
+      <p>For privacy questions or data-related requests, please email <a href="mailto:cnhuxun@gmail.com">cnhuxun@gmail.com</a>. Please do not share credentials or private data publicly.</p>
+      <p>We may update this policy to reflect feature changes or legal requirements and will revise the date at the top of this page accordingly.</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <p>Pageswell · GPLv3 · Original Rework-Reader Copyright © 2019 orzer · <a href="mailto:cnhuxun@gmail.com">Support</a> · <a href="../zh-Hans/" lang="zh-Hans">简体中文版</a> · <a href="../zh-Hant/" lang="zh-Hant">繁體中文版</a></p>
+    </div>
+  </footer>
+</body>
+</html>

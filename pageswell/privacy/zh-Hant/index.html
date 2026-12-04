@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="頁汐 - Pageswell 隱私權政策（繁體中文）：說明本機訂閱資料、系統鑰匙圈憑證、RSS 網路請求、FreshRSS / Feedbin 同步與個人 iCloud 快照的資訊處理方式。">
+  <title>隱私權政策（繁體中文） · 頁汐 - Pageswell</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="alternate" hreflang="zh-Hans" href="../zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="./">
+  <link rel="alternate" hreflang="en" href="../en-US/">
+</head>
+<body>
+  <header class="site-head">
+    <div class="shell">
+      <a class="brand" href="./">Pageswell <small>页汐 · 頁汐</small></a>
+      <nav class="nav">
+        <a href="mailto:cnhuxun@gmail.com">支援</a>
+        <a href="../zh-Hans/" lang="zh-Hans">简体中文</a>
+        <a href="./" aria-current="page">繁體中文</a>
+        <a href="../en-US/" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">Privacy Policy · 繁體中文</div>
+      <h1>隱私權政策</h1>
+      <p class="lead">我們重視您對訂閱來源、閱讀紀錄與帳號憑證的控制權。本政策說明「頁汐 - Pageswell」在裝置本機儲存、RSS 訂閱重新整理、選用第三方閱讀服務同步及個人 iCloud 備份中的資訊處理方式。</p>
+      <p class="meta">生效日期：2026 年 12 月 4 日</p>
+    </section>
+
+    <article class="paper">
+      <div class="toc">
+        <strong>目錄</strong>
+        <ul>
+          <li><a href="#scope">1. 適用範圍與基本原則</a></li>
+          <li><a href="#local">2. 裝置本機儲存與憑證保護</a></li>
+          <li><a href="#network">3. 訂閱網路請求、HTTP 風險與遠端同步</a></li>
+          <li><a href="#web-assets">4. 本機排版算繪與外部網頁內容</a></li>
+          <li><a href="#icloud">5. 個人 iCloud 快照與主動匯入匯出</a></li>
+          <li><a href="#permissions">6. 系統權限與本機系統介面</a></li>
+          <li><a href="#retention">7. 資料管理、快取清除與解除安裝說明</a></li>
+          <li><a href="#opensource">8. 開源軟體與第三方服務說明</a></li>
+          <li><a href="#contact">9. 聯絡方式與政策更新</a></li>
+        </ul>
+      </div>
+
+      <h2 id="scope">1. 適用範圍與基本原則</h2>
+      <p>本隱私權政策適用於 iPhone 與 iPad 平台上的「頁汐 - Pageswell」應用程式。</p>
+      <p><strong>不設自有行為收集伺服器：</strong>應用程式未整合第三方廣告 SDK、跨應用程式行為追蹤組件或第三方當機自動回報服務，開發者亦不營運收集您訂閱列表或閱讀紀錄的自有業務伺服器。您的閱讀資料預設儲存在您的裝置本機，僅在您重新整理訂閱來源、載入文章遠端媒體、連接您自行設定的遠端閱讀服務或手動建立個人 iCloud 快照時發生相應的網路通訊。</p>
+
+      <h2 id="local">2. 裝置本機儲存與憑證保護</h2>
+      <ul>
+        <li><strong>本機閱讀資料：</strong>您的訂閱來源列表、資料夾分類、已快取的文章標題與內文、已讀／未讀／收藏／稍後閱讀狀態、文章閱讀捲動位置，以及主題外觀與字體排印等偏好設定，均儲存於您裝置上的應用程式本機空間中。</li>
+        <li><strong>系統鑰匙圈（Keychain）保護：</strong>當您主動新增 FreshRSS 或 Feedbin 遠端帳號時，登入密碼或驗證權杖僅儲存在 iOS / iPadOS 系統鑰匙圈中，不會寫入一般設定檔案或個人 iCloud 資料庫快照。</li>
+      </ul>
+
+      <h2 id="network">3. 訂閱網路請求、HTTP 風險與遠端同步</h2>
+      <ul>
+        <li><strong>直接連線訂閱網站與圖片伺服器：</strong>重新整理本機訂閱來源、依需求下載文章內嵌圖片或開啟原文網頁時，您的裝置會直接向您所訂閱的目標網站或圖片託管伺服器發起網路請求。目標伺服器在標準網路通訊中會接收到您的裝置 IP 位址、請求網址及基本用戶端識別資訊（如包含作業系統版本、裝置類別與螢幕比例的請求標頭），相關資料處理適用各目標網站自身的隱私權政策。</li>
+        <li><strong>一般 HTTP 未加密風險提示：</strong>為相容部分仍僅提供傳統 HTTP 訂閱網址的部落格與網站，應用程式支援發起一般 HTTP 請求。請注意，<strong>一般 HTTP 請求缺少傳輸層加密</strong>，傳輸內容在不受信任的網路環境下可能被中間節點檢視或竄改；建議您優先使用 HTTPS 訂閱網址。</li>
+        <li><strong>FreshRSS 與 Feedbin 同步（選用功能）：</strong>僅在您主動新增並設定自建 FreshRSS 服務或 Feedbin 帳號後，應用程式才會與您指定的伺服器交換登入憑證、訂閱分類及未讀／收藏狀態。<strong>我們強烈建議為遠端帳號設定並使用 HTTPS 連線</strong>以保護憑證與同步資料安全。上述外部服務依其各自的條款與隱私權政策獨立處理資料。</li>
+      </ul>
+
+      <h2 id="web-assets">4. 本機排版算繪與外部網頁內容</h2>
+      <p>應用程式安裝包內建了離線數學公式算繪資源（MathJax）與本機網頁內容淨化組件（DOMPurify），文章內文排版與公式算繪皆在裝置本機完成，無須向外部腳本 CDN 發送請求。</p>
+      <p>但文章內文中引用的遠端圖片、音訊／視訊資源，或您主動在應用程式內瀏覽器及系統瀏覽器中開啟的外部網頁，仍會直接連線至相應的第三方網站伺服器。</p>
+
+      <h2 id="icloud">5. 個人 iCloud 快照與主動匯入匯出</h2>
+      <ul>
+        <li><strong>手動建立 iCloud 資料庫快照：</strong>僅當您在「設定 → 資料管理」中手動確認建立 iCloud 資料庫快照時，應用程式才會將目前已儲存的本機訂閱與文章資料庫匯出為獨立備份檔案，存入您個人 Apple 帳號關聯的 iCloud Drive 應用程式容器中，且不會自動覆寫既有備份。</li>
+        <li><strong>快照範圍與還原限制：</strong>該快照僅包含已儲存的訂閱來源與文章資料，<strong>不包含</strong>系統鑰匙圈中的遠端帳號登入憑證、閱讀捲動位置紀錄及一般介面偏好設定。啟動還原僅適用於純本機帳號且不存在待同步遠端變更的合格快照，並在替換前自動保留本機回滾副本。iCloud 儲存與同步受 Apple 隱私權政策及您的 Apple 帳號設定管理。</li>
+        <li><strong>OPML 匯入匯出與分享：</strong>透過 OPML 檔案匯入或匯出訂閱列表、將圖片儲存至相簿或透過系統分享面板分享文章連結，皆僅在您主動操作時執行。</li>
+      </ul>
+
+      <h2 id="permissions">6. 系統權限與本機系統介面</h2>
+      <ul>
+        <li><strong>相簿新增權限：</strong>僅在您於圖片瀏覽畫面主動選擇將文章圖片儲存至系統相簿時請求並使用；應用程式不會讀取或存取您相簿中的其他既有照片。</li>
+        <li><strong>相機權限說明：</strong>目前應用程式的系統權限設定中包含相機存取說明項目，但 <strong>Pageswell 應用程式本身並未提供拍照、掃碼或錄影功能</strong>。至於在應用程式內網頁檢視畫面中瀏覽特定外部網頁時，外部網頁內容是否可能觸發系統的相機權限詢問，取決於第三方網頁行為，目前尚未在全部外部網頁情境下逐一確認。即使您在系統設定中拒絕或關閉相機權限，也不會影響任何 RSS 訂閱、同步或文章閱讀功能。</li>
+        <li><strong>本機系統介面存取：</strong>應用程式及內建介面組件僅在裝置本機讀寫偏好設定、讀取本機快取與備份檔案時間資訊（用於管理快取及向您顯示備份修改時間）以及讀取系統運作時間間隔（用於統計重新整理耗時），上述資訊皆不用於跨應用程式追蹤或裝置指紋識別。</li>
+      </ul>
+
+      <h2 id="retention">7. 資料管理、快取清除與解除安裝說明</h2>
+      <ul>
+        <li><strong>移除遠端帳號：</strong>在應用程式內刪除 FreshRSS 或 Feedbin 帳號會清除本機儲存的登入憑證、對應文章快取與待同步紀錄，但<strong>不會</strong>註銷或刪除您在對應遠端伺服器上的帳號及雲端資料。</li>
+        <li><strong>清除快取：</strong>「設定 → 關於 → 清除快取」僅清除應用程式內網頁檢視的暫存記憶體與磁碟快取，不會刪除您的本機訂閱資料庫、依需求下載的圖片快取或個人 iCloud Drive 中的備份檔案。</li>
+        <li><strong>解除安裝應用程式的資料留存說明：</strong>從裝置解除安裝應用程式會移除本機應用程式沙盒內的資料庫與快取檔案，但<strong>不能保證系統必然自動清除已儲存在 iOS 系統鑰匙圈中的登入憑證，也不會刪除您個人 iCloud Drive 中已建立的資料庫快照</strong>。若您希望清除本機儲存的遠端帳號憑證，建議在解除安裝前先於應用程式內刪除相應帳號；個人 iCloud Drive 中的快照檔案可由您在系統 iCloud 儲存空間管理或「檔案」App 中自行刪除。</li>
+      </ul>
+
+      <h2 id="opensource">8. 開源軟體與第三方服務說明</h2>
+      <p>頁汐 - Pageswell 基於原始開源專案 <a href="https://github.com/zsy78191/Rework-Reader" rel="noopener noreferrer"><code>Rework-Reader</code></a> 修改演進（保留 <code>Copyright (c) 2019 orzer</code> 等原始聲明），依據 <strong>GNU General Public License v3.0（GPLv3）</strong> 發布；原上游儲存庫並非目前版本的對應原始碼。使用內建開源組件本身不會將您的閱讀資料傳送給各開源組件作者。開源專案連結與授權聲明可在應用程式內「設定 → 關於 → 開源授權」中檢視。對應原始碼下載將於應用程式公開散布前提供。</p>
+
+      <h2 id="contact">9. 聯絡方式與政策更新</h2>
+      <p>如有隱私諮詢或個人資料相關請求，請寄送電子郵件至 <a href="mailto:cnhuxun@gmail.com">cnhuxun@gmail.com</a>。請勿公開提交密碼、權杖或私人資料。</p>
+      <p>若應用程式功能或適用法律法規有所變更，我們將更新本政策並調整頁面頂端的更新日期。</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <p>頁汐 - Pageswell · GPLv3 · Original Rework-Reader Copyright © 2019 orzer · <a href="mailto:cnhuxun@gmail.com">技術支援</a> · <a href="../zh-Hans/" lang="zh-Hans">简体中文版</a> · <a href="../en-US/" lang="en">English Version</a></p>
+    </div>
+  </footer>
+</body>
+</html>

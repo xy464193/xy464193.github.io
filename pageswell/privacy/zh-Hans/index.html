@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="页汐 - Pageswell 隐私政策（简体中文）：说明本地订阅数据、系统钥匙串凭据、RSS 网络请求、FreshRSS / Feedbin 同步与个人 iCloud 快照的信息处理方式。">
+  <title>隐私政策（简体中文） · 页汐 - Pageswell</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="alternate" hreflang="zh-Hans" href="./">
+  <link rel="alternate" hreflang="zh-Hant" href="../zh-Hant/">
+  <link rel="alternate" hreflang="en" href="../en-US/">
+</head>
+<body>
+  <header class="site-head">
+    <div class="shell">
+      <a class="brand" href="./">Pageswell <small>页汐 · 頁汐</small></a>
+      <nav class="nav">
+        <a href="mailto:cnhuxun@gmail.com">支持</a>
+        <a href="./" aria-current="page">简体中文</a>
+        <a href="../zh-Hant/" lang="zh-Hant">繁體中文</a>
+        <a href="../en-US/" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">Privacy Policy · 简体中文</div>
+      <h1>隐私政策</h1>
+      <p class="lead">我们重视您对订阅源、阅读记录与账户凭据的控制权。本政策说明「页汐 - Pageswell」在设备本地存储、RSS 订阅刷新、可选第三方阅读服务同步及个人 iCloud 备份中的信息处理方式。</p>
+      <p class="meta">生效日期：2026 年 12 月 4 日</p>
+    </section>
+
+    <article class="paper">
+      <div class="toc">
+        <strong>目录</strong>
+        <ul>
+          <li><a href="#scope">1. 适用范围与基本原则</a></li>
+          <li><a href="#local">2. 设备本地存储与凭据保护</a></li>
+          <li><a href="#network">3. 订阅源网络请求、HTTP 风险与远端同步</a></li>
+          <li><a href="#web-assets">4. 本地排版渲染与外部网页内容</a></li>
+          <li><a href="#icloud">5. 个人 iCloud 快照与主动导入导出</a></li>
+          <li><a href="#permissions">6. 系统权限与本地系统接口</a></li>
+          <li><a href="#retention">7. 数据管理、缓存清理与卸载说明</a></li>
+          <li><a href="#opensource">8. 开源软件与第三方服务说明</a></li>
+          <li><a href="#contact">9. 联系方式与政策更新</a></li>
+        </ul>
+      </div>
+
+      <h2 id="scope">1. 适用范围与基本原则</h2>
+      <p>本隐私政策适用于 iPhone 与 iPad 平台上的「页汐 - Pageswell」应用程序。</p>
+      <p><strong>不设自有行为采集服务器：</strong>应用未集成第三方广告 SDK、跨应用行为追踪组件或第三方崩溃自动上报服务，开发者不运营用于收集您订阅列表或阅读记录的自有业务服务器。您的阅读数据默认保存在您的设备本地，仅在您刷新订阅源、加载文章远程媒体、连接您自行配置的远端阅读服务或手动创建个人 iCloud 快照时发生相应的网络通信。</p>
+
+      <h2 id="local">2. 设备本地存储与凭据保护</h2>
+      <ul>
+        <li><strong>本地阅读数据：</strong>您的订阅源列表、文件夹分类、已缓存的文章标题与正文、已读/未读/收藏/稍后读状态、文章阅读滚动位置，以及主题外观与字体排印等偏好设置，均保存在您设备上的应用本地存储中。</li>
+        <li><strong>系统钥匙串（Keychain）保护：</strong>当您主动添加 FreshRSS 或 Feedbin 远端账户时，登录密码或认证令牌仅保存在 iOS / iPadOS 系统钥匙串中，不会写入普通配置文件或个人 iCloud 数据库快照。</li>
+      </ul>
+
+      <h2 id="network">3. 订阅源网络请求、HTTP 风险与远端同步</h2>
+      <ul>
+        <li><strong>直接访问订阅网站与图片服务器：</strong>刷新本地订阅源、按需下载文章内嵌图片或打开原文网页时，您的设备会直接向您所订阅的目标网站或图片托管服务器发起网络请求。目标服务器在标准网络通信中会接收到您的设备 IP 地址、所请求的网址以及基础客户端标识（如包含操作系统版本、设备类别与屏幕比例的请求头信息），相关数据处理适用各目标网站自身的隐私政策。</li>
+        <li><strong>普通 HTTP 未加密风险提示：</strong>为兼容部分仍仅提供传统 HTTP 订阅地址的博客与网站，应用支持发起普通 HTTP 请求。请注意，<strong>普通 HTTP 请求缺少传输层加密</strong>，传输内容在不可信网络环境下可能被中间节点查看或篡改；建议您优先使用 HTTPS 订阅地址。</li>
+        <li><strong>FreshRSS 与 Feedbin 同步（可选功能）：</strong>仅在您主动添加并配置自建 FreshRSS 服务或 Feedbin 账户后，应用才会与您指定的服务器交换登录凭据、订阅分类及未读/收藏状态。<strong>我们强烈建议为远端账户配置并使用 HTTPS 连接</strong>以保护凭据与同步数据安全。上述外部服务按其各自的条款与隐私政策独立处理数据。</li>
+      </ul>
+
+      <h2 id="web-assets">4. 本地排版渲染与外部网页内容</h2>
+      <p>应用安装包内置了离线数学公式渲染资源（MathJax）与本地网页内容净化组件（DOMPurify），文章正文排版与公式渲染在设备本地完成，无需向外部脚本 CDN 发送请求。</p>
+      <p>但文章正文中引用的远程图片、音视频资源，或您主动在应用内浏览器及系统浏览器中打开的外部网页，仍会直接连接相应的第三方网站服务器。</p>
+
+      <h2 id="icloud">5. 个人 iCloud 快照与主动导入导出</h2>
+      <ul>
+        <li><strong>手动创建 iCloud 数据库快照：</strong>仅当您在「设置 → 数据管理」中手动确认创建 iCloud 数据库快照时，应用才会将当前已保存的本地订阅与文章数据库导出为独立备份文件，存入您个人 Apple 账户关联的 iCloud Drive 应用容器中，且不会自动覆盖既往备份。</li>
+        <li><strong>快照范围与恢复限制：</strong>该快照仅包含已保存的订阅源与文章数据，<strong>不包含</strong>系统钥匙串中的远端账户登录凭据、阅读滚动位置记录及常规界面偏好。启动恢复仅适用于纯本地账户且不存在待同步远端更改的合格快照，并在替换前自动保留本地回滚副本。iCloud 存储与同步受 Apple 隐私政策及您的 Apple 账户设置管理。</li>
+        <li><strong>OPML 导入导出与分享：</strong>通过 OPML 文件导入或导出订阅列表、将图片保存至相册或通过系统分享面板分享文章链接，均仅在您主动操作时执行。</li>
+      </ul>
+
+      <h2 id="permissions">6. 系统权限与本地系统接口</h2>
+      <ul>
+        <li><strong>相册添加权限：</strong>仅在您于图片浏览界面主动选择将文章图片保存到系统相册时请求并使用；应用不会读取或访问您相册中的其他既有照片。</li>
+        <li><strong>相机权限说明：</strong>当前应用的系统权限配置中包含相机访问说明项，但 <strong>Pageswell 应用自身并未提供拍照、扫码或录制视频功能</strong>。至于在应用内网页视图中浏览特定外部网页时，外部网页内容是否可能触发系统的相机权限询问，取决于第三方网页行为，目前尚未在全部外部网页场景下逐一确认。即使您在系统设置中拒绝或关闭相机权限，也不会影响任何 RSS 订阅、同步或文章阅读功能。</li>
+        <li><strong>本地系统接口访问：</strong>应用及内置界面组件仅在设备本地读写偏好设置、读取本地缓存与备份文件时间信息（用于管理缓存及向您展示备份修改时间）以及读取系统运行时间间隔（用于统计刷新耗时），上述信息均不用于跨应用追踪或设备指纹识别。</li>
+      </ul>
+
+      <h2 id="retention">7. 数据管理、缓存清理与卸载说明</h2>
+      <ul>
+        <li><strong>移除远端账户：</strong>在应用内删除 FreshRSS 或 Feedbin 账户会清除本机保存的登录凭据、对应文章缓存与待同步记录，但<strong>不会</strong>注销或删除您在对应远端服务器上的账户及云端数据。</li>
+        <li><strong>清理缓存：</strong>「设置 → 关于 → 清理缓存」仅清除应用内网页视图的临时内存与磁盘缓存，不会删除您的本地订阅数据库、按需图片缓存或个人 iCloud Drive 中的备份文件。</li>
+        <li><strong>卸载应用的数据留存说明：</strong>从设备卸载应用会移除本地应用沙箱内的数据库与缓存文件，但<strong>不能保证系统必然自动清除已保存在 iOS 系统钥匙串中的登录凭据，也不会删除您个人 iCloud Drive 中已创建的数据库快照</strong>。如您希望清除本机保存的远端账户凭据，建议在卸载应用前先于应用内删除相应账户；个人 iCloud Drive 中的快照文件可由您在系统 iCloud 存储空间管理或「文件」App 中自行删除。</li>
+      </ul>
+
+      <h2 id="opensource">8. 开源软件与第三方服务说明</h2>
+      <p>页汐 - Pageswell 基于原始开源项目 <a href="https://github.com/zsy78191/Rework-Reader" rel="noopener noreferrer"><code>Rework-Reader</code></a> 修改演进（保留 <code>Copyright (c) 2019 orzer</code> 等原始声明），依据 <strong>GNU General Public License v3.0（GPLv3）</strong> 发布；原上游仓库并非当前版本的对应源码。使用内置开源组件本身不会将您的阅读数据发送给各开源组件作者。开源项目链接及许可声明可在应用内「设置 → 关于 → 开源许可」中查看。对应源码下载将在应用公开分发前提供。</p>
+
+      <h2 id="contact">9. 联系方式与政策更新</h2>
+      <p>如有隐私咨询或个人数据相关请求，请发送邮件至 <a href="mailto:cnhuxun@gmail.com">cnhuxun@gmail.com</a>。请勿公开提交密码、令牌或私人数据。</p>
+      <p>若应用功能或适用法律法规发生变化，我们将更新本政策并调整页面顶部的更新日期。</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <p>页汐 - Pageswell · GPLv3 · Original Rework-Reader Copyright © 2019 orzer · <a href="mailto:cnhuxun@gmail.com">技术支持</a> · <a href="../zh-Hant/" lang="zh-Hant">繁體中文版</a> · <a href="../en-US/" lang="en">English Version</a></p>
+    </div>
+  </footer>
+</body>
+</html>
