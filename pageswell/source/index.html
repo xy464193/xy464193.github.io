@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pageswell（页汐 / 頁汐）GPLv3 对应源码（Corresponding Source）获取、校验与离线构建说明">
+  <title>GPLv3 开源源码说明 · Source Code · Pageswell</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="shell">
+      <a class="brand" href="../">Pageswell <small>页汐 · 頁汐</small></a>
+      <nav class="nav">
+        <a href="../">产品首页</a>
+        <a href="../support/">支持 / Support</a>
+        <a href="./" aria-current="page">开源源码 / Source</a>
+        <a href="../privacy/zh-Hans/">简体隐私</a>
+        <a href="../privacy/zh-Hant/">繁體隱私</a>
+        <a href="../privacy/en-US/" lang="en">Privacy (EN)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">GNU General Public License v3.0 · Corresponding Source</div>
+      <h1>开源许可与对应源码获取说明</h1>
+      <p class="lead">Pageswell（页汐 / 頁汐）遵循 GNU General Public License v3（GPLv3）。本页说明正式发行版本对应源码的免费获取方式、完整性校验流程与本地离线构建方法。</p>
+    </section>
+
+    <article class="paper">
+      <div class="toc">
+        <strong>目录 · Contents</strong>
+        <ul>
+          <li><a href="#license">1. 许可证与版权署名</a></li>
+          <li><a href="#download">2. 对应源码下载入口（按版本绑定）</a></li>
+          <li><a href="#scope">3. 对应源码归档包含范围</a></li>
+          <li><a href="#verify-build">4. 完整性校验与离线构建方法</a></li>
+          <li><a href="#third-party">5. 第三方开源组件说明</a></li>
+          <li><a href="#english">6. English Corresponding Source Notice</a></li>
+        </ul>
+      </div>
+
+      <h2 id="license">1. 许可证与版权署名</h2>
+      <p>Pageswell 是基于原始开源项目 <a href="https://github.com/zsy78191/Rework-Reader" rel="noopener noreferrer"><code>Rework-Reader</code></a> 演进的衍生修改作品，整体以 <strong><a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener noreferrer">GNU General Public License, Version 3, 29 June 2007（GPLv3）</a></strong> 授权发布。</p>
+      <ul>
+        <li><strong>原始项目（Original Project）：</strong><a href="https://github.com/zsy78191/Rework-Reader" rel="noopener noreferrer">https://github.com/zsy78191/Rework-Reader</a>，完整保留原 Rework-Reader 工程源码中的原始作者署名、版权声明与许可头（包括 <code>Copyright (c) 2019 orzer</code> 等声明）。<strong>注意：原上游仓库不是 Pageswell 当前版本的对应源码</strong>；Pageswell 版本对应源码及 GPLv3 绑定信息以本页面为准。</li>
+        <li><strong>修改记录说明：</strong>2026 年修改版本（Pageswell / 页汐，维护者 <a href="https://github.com/xy464193" rel="noopener noreferrer">xyhux / xy464193</a>）包含本地数据库架构升级、多账户同步策略、退役组件替换、本地数学公式与 HTML 净化集成以及多语言/关于页更新。</li>
+        <li><strong>对应源码提供时机与权利保障：</strong>依据 GPLv3 相关条款，与每次对外分发的二进制版本相绑定的完整对应源码（Corresponding Source），将在该二进制版本对外分发前或同时免费公开提供，供接收者自由获取、研究、修改与再分发（开发者个人签名私钥、Apple 开发者账户凭据及 App Store 专有分发描述文件不属于源码范围，接收者可使用无签名模式或自有开发者签名进行构建）。</li>
+      </ul>
+
+      <h2 id="download">2. 对应源码下载入口（按正式发行版本绑定）</h2>
+      <p>以下公开源码仓库与确定性对应源码归档包已与正式发行版本完成同源哈希绑定并免费公开提供：</p>
+      <ul>
+        <li><strong>当前绑定发行候选版本：</strong><code>Pageswell 1.0.0 (Build 1)</code>（免费开源发行）</li>
+        <li><strong>绑定冻结源码提交（Frozen Source Commit）：</strong><code>78a5c9131860a78ecdbb19426ef4470f88af6e60</code>（干净工作树导出 <code>2,254</code> 个源码文件）</li>
+        <li><strong>对应签名 IPA SHA-256（同源构建产物校验值）：</strong><code>b592ff89e146cbaf670ffc2a2ac0cfa1eee75e7ea8d0f82796b78772f144c4b8</code></li>
+        <li><strong>对应源码归档包：</strong><code>Pageswell-1.0.0-build1-corresponding-source.tar.gz</code>（<code>7,334,148</code> bytes，<a href="https://github.com/xy464193/pageswell/releases/download/v1.0.0-build1/Pageswell-1.0.0-build1-corresponding-source.tar.gz" rel="noopener noreferrer">直接下载 Release 归档包</a>）</li>
+        <li><strong>归档包 SHA-256（<code>ARCHIVE_SHA256</code>）：</strong><code>a8e73ed360747889890e26afc310d5db34294cc91498d22ad8d7bb393f88f079</code></li>
+        <li><strong>源码清单 SHA-256（<code>SOURCE_MANIFEST_SHA256</code>）：</strong><code>7b67f09476e72c5f04d67bd99f23984a20fd2747b82604d3ffe42b6fbf57ea7b</code></li>
+        <li><strong>MathJax 2.7.5 上游完整源码补充归档：</strong><a href="https://github.com/xy464193/pageswell/releases/download/v1.0.0-build1/mathjax-2.7.5-upstream-full-source.tgz" rel="noopener noreferrer"><code>mathjax-2.7.5-upstream-full-source.tgz</code></a>（SHA-256：<code>7fc8acc02a4930cdc59983ba4003686208af39fc855245fa8ae8d4b27fab781b</code>，含全部 <code>1,364</code> 个未压缩 <code>unpacked/</code> 源文件及字体源，可确定性复现内置紧凑包）</li>
+        <li><strong>公开源码仓库与 Releases：</strong><a href="https://github.com/xy464193/pageswell" rel="noopener noreferrer">https://github.com/xy464193/pageswell</a>（Release 下载：<a href="https://github.com/xy464193/pageswell/releases/tag/v1.0.0-build1" rel="noopener noreferrer">v1.0.0-build1</a>）</li>
+      </ul>
+
+      <h2 id="scope">3. 对应源码归档包含范围</h2>
+      <p>对应源码包由确定性归档脚本（<code>Scripts/export-corresponding-source.py</code>）从干净冻结的正式发行提交导出，包含构建该版本应用所需的全部源码与本地依赖输入：</p>
+      <ul>
+        <li>Pageswell 全部 Objective-C / Swift 源码、Xcode 工程与 Workspace 配置（<code>rework-reader.xcodeproj</code>、<code>rework-reader.xcworkspace</code>）、<code>Podfile</code> 与 <code>Podfile.lock</code>、资源资产及三语本地化文件。</li>
+        <li><code>Vendor/</code> 下全部 26 项活跃 CocoaPods 本地依赖源码与原始 podspec、本地 Marked 18.3.0 与 Highlight.js 11.12.0 官方源码归档及复现校验脚本（<code>Vendor/WebComponents/verify.py</code>）、本地 MathJax 2.7.5 资源与完整性清单、本地 DOMPurify 3.5.0 文件与来源记录、SDK 隐私清单以及 39 份第三方许可材料与索引。</li>
+        <li>离线安装与校验脚本（<code>Scripts/install-local-pods.py</code>、<code>Scripts/verify-local-pods.rb</code> 等）、根目录 <code>LICENSE</code>（GPLv3 全文）及 <code>PageswellSourceManifest.json</code>。</li>
+        <li><strong>排除范围：</strong>不包含私人开发仓库及内部 Git 历史、内部研究草稿、已退役且不参与链接的历史库、本机私有签名配置文件及任何 Apple 私钥或描述文件。</li>
+      </ul>
+
+      <h2 id="verify-build">4. 完整性校验与本地离线构建方法</h2>
+      <p>获取正式版对应源码归档包后，可在安装有 macOS、Xcode（26.4.1 或兼容版本）、Python 3、Ruby 及 CocoaPods 1.16.2 的环境中独立校验并完成离线无签名 Release 编译：</p>
+      <ol>
+        <li>核对下载的 <code>Pageswell-1.0.0-build1-corresponding-source.tar.gz</code> 文件 SHA-256 为 <code>a8e73ed360747889890e26afc310d5db34294cc91498d22ad8d7bb393f88f079</code>，并解压至空目录。</li>
+        <li>在解压后的 <code>Pageswell-source</code> 根目录核验源码清单：<br><code>python3 Scripts/export-corresponding-source.py verify --manifest-sha256 7b67f09476e72c5f04d67bd99f23984a20fd2747b82604d3ffe42b6fbf57ea7b</code></li>
+        <li>安装全部 26 项本地依赖（支持无网络环境）：<br><code>python3 Scripts/install-local-pods.py --corresponding-source</code></li>
+        <li>执行无签名 Release 编译：<br><code>xcodebuild -workspace rework-reader.xcworkspace -scheme rework-reader -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build</code></li>
+      </ol>
+
+      <h2 id="third-party">5. 原始项目与第三方开源组件说明</h2>
+      <p>Pageswell 修改自原始开源项目 <a href="https://github.com/zsy78191/Rework-Reader" rel="noopener noreferrer">Rework-Reader</a>，并集成了 26 项活跃 CocoaPods 组件及 Marked 18.3.0（MIT）、Highlight.js 11.12.0（BSD-3-Clause）、MathJax 2.7.5（Apache-2.0）、DOMPurify 3.5.0（MPL-2.0 OR Apache-2.0）等开源软件，各第三方组件保留其各自的原始许可证与版权声明。完整项目链接（含原始项目与对应源码入口共 31 项）与许可声明（39 份材料）随源码包 <code>Vendor/Licenses/</code> 及应用内「设置 → 关于 → 开源许可」一并提供。</p>
+
+      <h2 id="english" lang="en">6. English Corresponding Source Notice</h2>
+      <p lang="en">Pageswell is free and open-source software licensed under the <strong><a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener noreferrer">GNU General Public License v3.0 (GPLv3)</a></strong>, modified from the original <a href="https://github.com/zsy78191/Rework-Reader" rel="noopener noreferrer"><code>Rework-Reader</code></a> project (retaining upstream authorship, copyright, and license notices including <code>Copyright (c) 2019 orzer</code>, with 2026 modifications by <a href="https://github.com/xy464193" rel="noopener noreferrer">xyhux</a>). <strong>The upstream repository is not the corresponding source for Pageswell.</strong></p>
+      <p lang="en">For release candidate <code>Pageswell 1.0.0 (Build 1)</code> (frozen source commit <code>78a5c9131860a78ecdbb19426ef4470f88af6e60</code>, signed IPA SHA-256 <code>b592ff89e146cbaf670ffc2a2ac0cfa1eee75e7ea8d0f82796b78772f144c4b8</code>), the deterministic Corresponding Source archive <code>Pageswell-1.0.0-build1-corresponding-source.tar.gz</code> (SHA-256 <code>a8e73ed360747889890e26afc310d5db34294cc91498d22ad8d7bb393f88f079</code>, manifest SHA-256 <code>7b67f09476e72c5f04d67bd99f23984a20fd2747b82604d3ffe42b6fbf57ea7b</code>)—including the offline CocoaPods installer (<code>Scripts/install-local-pods.py --corresponding-source</code>), Marked 18.3.0 &amp; Highlight.js 11.12.0 source archives, third-party license notices, and unsigned Release build instructions—is published free of charge in our public repository <a href="https://github.com/xy464193/pageswell" rel="noopener noreferrer"><code>xy464193/pageswell</code></a> (<a href="https://github.com/xy464193/pageswell/releases/download/v1.0.0-build1/Pageswell-1.0.0-build1-corresponding-source.tar.gz" rel="noopener noreferrer">direct archive download</a>).</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <p>Pageswell（页汐 / 頁汐） · Licensed under GPLv3 · Original Rework-Reader Copyright © 2019 orzer · <a href="../">产品首页</a> · <a href="../support/">技术支持</a> · <a href="../privacy/zh-Hans/">隐私政策</a> · <a href="../privacy/en-US/" lang="en">Privacy Policy</a></p>
+    </div>
+  </footer>
+</body>
+</html>

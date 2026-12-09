@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pageswell（页汐 / 頁汐）技术支持、常见问题与反馈渠道">
+  <title>技术支持 · Support · Pageswell</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="shell">
+      <a class="brand" href="../">Pageswell <small>页汐 · 頁汐</small></a>
+      <nav class="nav">
+        <a href="../">产品首页</a>
+        <a href="./" aria-current="page">支持 / Support</a>
+        <a href="../source/">开源源码 / Source</a>
+        <a href="../privacy/zh-Hans/">简体隐私</a>
+        <a href="../privacy/zh-Hant/">繁體隱私</a>
+        <a href="../privacy/en-US/" lang="en">Privacy (EN)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">Technical Support · 技术支持</div>
+      <h1>使用帮助与技术支持</h1>
+      <p class="lead">本页汇总 Pageswell（页汐 / 頁汐）关于本地订阅、FreshRSS / Feedbin 同步、传输安全、iCloud 快照及问题反馈渠道的说明。</p>
+    </section>
+
+    <article class="paper">
+      <div class="toc">
+        <strong>目录 · Contents</strong>
+        <ul>
+          <li><a href="#quickstart">1. 快速开始（无需注册账号）</a></li>
+          <li><a href="#remote-sync">2. 连接 FreshRSS 与 Feedbin（建议使用 HTTPS）</a></li>
+          <li><a href="#icloud-snapshot">3. iCloud 数据库快照与恢复说明</a></li>
+          <li><a href="#cache-delete">4. 清理缓存、删除账户与卸载说明</a></li>
+          <li><a href="#en-support">5. English Support Summary</a></li>
+          <li><a href="#contact">6. 联系与问题反馈 · Contact</a></li>
+        </ul>
+      </div>
+
+      <h2 id="quickstart">1. 快速开始（无需注册第三方账号）</h2>
+      <ul>
+        <li>首次打开应用后，添加 <strong>本地账户（Local）</strong>，即可直接在 iPhone 或 iPad 上输入 RSS / Atom 订阅源地址开始阅读。</li>
+        <li>已有订阅列表的用户可在设置或账户管理中通过标准 <strong>OPML</strong> 文件批量导入或导出本地订阅源。</li>
+        <li><strong>网络传输安全提示：</strong>为兼容部分仅提供传统 HTTP 链接的博客或订阅源，应用支持普通 HTTP 抓取；请注意普通 HTTP 请求缺少传输层加密，网络路径上的节点可能观察或篡改传输内容，建议优先订阅提供 HTTPS 地址的信息源。</li>
+      </ul>
+
+      <h2 id="remote-sync">2. 连接 FreshRSS 与 Feedbin（建议使用 HTTPS）</h2>
+      <ul>
+        <li><strong>FreshRSS：</strong>连接自建 FreshRSS 服务时，请确认服务端已开启 API 访问权限，并填写 API 地址与独立的 API 密码。<strong>强烈建议为自建 FreshRSS 服务器配置有效的 HTTPS 加密连接</strong>，避免认证凭据与同步内容在未加密网络中明文传输。</li>
+        <li><strong>Feedbin：</strong>使用 Feedbin 账户邮箱与密码通过官方 HTTPS 接口同步订阅文件夹、未读状态及星标收藏。</li>
+        <li><strong>同步策略：</strong>可在每个账户的设置中独立选择「后台刷新」「启动时刷新」或「仅手动刷新」。iOS 后台刷新执行频率由系统根据电量、网络及使用习惯统一调度。</li>
+      </ul>
+
+      <h2 id="icloud-snapshot">3. iCloud 数据库快照与恢复说明</h2>
+      <ul>
+        <li>在「设置 → 数据管理」中手动选择创建 iCloud 数据库快照时，应用会将当前已保存的本地订阅与文章数据库导出至您个人 Apple 账户下的 iCloud Drive 应用容器，并保留既往历史快照。</li>
+        <li>快照不包含系统钥匙串中的远端服务密码/令牌、文章阅读滚动位置记录及常规界面偏好设置。自动冷启动恢复仅适用于纯本地（Local）账户且无待同步远端操作的合格备份，并在替换前自动保留本地回滚副本。</li>
+      </ul>
+
+      <h2 id="cache-delete">4. 清理缓存、删除账户与卸载说明</h2>
+      <ul>
+        <li><strong>清理缓存：</strong>「设置 → 关于 → 清理缓存」仅清理内置网页视图的临时网页缓存，不会删除已订阅源、本地文章数据库、按需图片缓存或个人 iCloud Drive 中的快照文件。</li>
+        <li><strong>删除远端账户：</strong>在应用内移除 FreshRSS 或 Feedbin 账户会清除本机保存的登录凭据、文章缓存与待同步记录，但不会注销或删除对应第三方服务器上的账户及云端数据。</li>
+        <li><strong>卸载应用提示：</strong>卸载应用会移除设备上的本地应用沙箱数据，但<strong>不保证自动清除已写入 iOS 系统钥匙串（Keychain）的凭据或您个人 iCloud Drive 中的数据库快照</strong>。如需清除已保存凭据，建议在卸载前先于应用内移除对应远端账户；iCloud 快照可在系统「设置 → Apple 账户 → iCloud」或「文件」App 中管理与删除。</li>
+      </ul>
+
+      <h2 id="en-support" lang="en">5. English Support Summary</h2>
+      <p lang="en"><strong>Local Feeds &amp; HTTP/HTTPS Notice:</strong> Create a <em>Local</em> account in Pageswell to subscribe to RSS/Atom feeds or import/export OPML files directly on your iPhone or iPad. Plain HTTP feeds are supported for compatibility, but plain HTTP lacks transport encryption—prefer HTTPS feed URLs whenever available.</p>
+      <p lang="en"><strong>FreshRSS &amp; Feedbin:</strong> Connect your self-hosted FreshRSS endpoint or Feedbin account to sync folders, unread states, and starred items, with independent per-account sync modes (Background, On Start, Manual). <strong>Always use HTTPS for remote account endpoints</strong> to protect credentials and sync traffic in transit.</p>
+      <p lang="en"><strong>Data, Cache &amp; Uninstallation:</strong> Manual snapshots under <em>Settings &gt; Data Management</em> save committed subscription/article data to your personal iCloud Drive (excluding Keychain credentials and reading-scroll positions). <em>Settings &gt; About &gt; Clear Cache</em> clears temporary webpage data only. Uninstalling Pageswell removes local app sandbox files, <strong>but does not necessarily remove iOS Keychain credentials or personal iCloud Drive snapshots</strong>—remove remote accounts in the app before uninstalling if you want saved credentials cleared immediately.</p>
+
+      <h2 id="contact">6. 联系与问题反馈 · Contact</h2>
+      <p>如需提交错误报告、功能建议、隐私咨询或开源合规问询，请通过维护者已公开的支持主页联系我们：</p>
+      <ul>
+        <li>维护者 GitHub 主页（已公开有效入口）：<a href="https://github.com/xy464193" rel="noopener noreferrer">https://github.com/xy464193</a></li>
+        <li>公开源码仓库与问题反馈入口：<a href="https://github.com/xy464193/pageswell" rel="noopener noreferrer">https://github.com/xy464193/pageswell</a></li>
+      </ul>
+      <p class="quiet">提示：提交问题反馈时请注明您的设备型号、iOS / iPadOS 系统版本及 Pageswell 版本号，请勿在公开反馈中粘贴账号密码或私有订阅令牌。</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <p>Pageswell（页汐 / 頁汐） · <a href="../">产品首页</a> · <a href="../source/">开源源码</a> · <a href="../privacy/zh-Hans/">简体隐私政策</a> · <a href="../privacy/zh-Hant/">繁體隱私權政策</a> · <a href="../privacy/en-US/" lang="en">Privacy Policy</a></p>
+    </div>
+  </footer>
+</body>
+</html>
