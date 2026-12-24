@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Margeon Privacy Policy: on-device storage, System Keychain credential protection, direct RSS feed requests, optional FreshRSS/Feedbin sync, and data controls.">
+  <title>Privacy Policy · Margeon</title>
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <link rel="alternate" hreflang="zh-CN" href="../zh-CN/">
+  <link rel="alternate" hreflang="en" href="./">
+</head>
+<body>
+  <header class="site-head">
+    <div class="shell">
+      <a class="brand" href="../../">Margeon <small>页边</small></a>
+      <nav class="nav">
+        <a href="../../">Overview</a>
+        <a href="../../support/">Support</a>
+        <a href="../zh-CN/" lang="zh-CN">中文</a>
+        <a href="./" aria-current="page">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">Privacy Policy · English</div>
+      <h1>Privacy Policy</h1>
+      <p class="lead">We respect your full control over your subscriptions, reading history, and account credentials. This policy explains how Margeon handles information across on-device storage, RSS feed updates, and optional remote sync services.</p>
+      <p class="meta">Effective Date: December 24, 2026</p>
+    </section>
+
+    <article class="paper">
+      <div class="toc">
+        <strong>Contents</strong>
+        <ul>
+          <li><a href="#scope">1. Scope &amp; Core Principles</a></li>
+          <li><a href="#local">2. On-Device Storage &amp; Credential Protection</a></li>
+          <li><a href="#network">3. Feed Requests &amp; Optional Remote Sync</a></li>
+          <li><a href="#web-assets">4. Local Rendering vs. External Web Content</a></li>
+          <li><a href="#opml">5. OPML Import/Export &amp; System Sharing</a></li>
+          <li><a href="#permissions">6. System Permissions &amp; On-Device APIs</a></li>
+          <li><a href="#retention">7. Data Controls, Cache &amp; Uninstallation</a></li>
+          <li><a href="#testflight">8. TestFlight Beta Testing Data &amp; Feedback</a></li>
+          <li><a href="#contact">9. Contact &amp; Policy Updates</a></li>
+        </ul>
+      </div>
+
+      <h2 id="scope">1. Scope &amp; Core Principles</h2>
+      <p>This Privacy Policy applies to the <strong>Margeon</strong> application (<code>页边</code>) for iPhone and iPad.</p>
+      <p><strong>No third-party tracking or developer-operated servers:</strong> Margeon is built natively with pure Swift and SwiftUI and integrates zero third-party advertising SDKs, analytics libraries, cross-app trackers, or third-party crash-reporting services. The developer does not operate servers that collect your subscriptions, articles, or reading activity, and the app does not upload your data to iCloud or CloudKit. Your reading data stays on your device by default; network connections occur only when fetching feeds or remote media you subscribe to, or when syncing with a remote reading service you choose to configure.</p>
+
+      <h2 id="local">2. On-Device Storage &amp; Credential Protection</h2>
+      <ul>
+        <li><strong>Local reading database:</strong> Your feed subscriptions, folders, cached article titles and body text, read/unread/starred/read-later states, reading progress, and appearance or typography preferences are stored locally in the app sandbox on your device.</li>
+        <li><strong>System Keychain protection:</strong> When you connect an optional FreshRSS or Feedbin account, your password or API authentication token is stored exclusively in the iOS / iPadOS System Keychain—never in plain-text preference files and never transmitted to the developer.</li>
+      </ul>
+
+      <h2 id="network">3. Feed Requests &amp; Optional Remote Sync</h2>
+      <ul>
+        <li><strong>Direct connections to feed hosts:</strong> When refreshing local feeds or loading remote images, audio, or video referenced in an article, your device connects directly to the respective publisher or media server. Those servers receive standard network metadata such as your IP address, requested URL, and basic HTTP request headers.</li>
+        <li><strong>HTTPS recommendation:</strong> To remain compatible with legacy feeds and external web articles, the built-in web reader allows loading web content over the URLs provided by publishers. Plain HTTP lacks transport encryption, so we recommend using HTTPS feed URLs whenever available.</li>
+        <li><strong>Optional FreshRSS &amp; Feedbin sync:</strong> Only after you explicitly add a remote account does Margeon communicate with your specified FreshRSS server or Feedbin API to exchange credentials, folders, feeds, and read/star states. We strongly recommend configuring valid HTTPS on any self-hosted FreshRSS server.</li>
+      </ul>
+
+      <h2 id="web-assets">4. Local Rendering vs. External Web Content</h2>
+      <p>HTML sanitization and article layout run locally on your device without calling external script CDNs. However, remote images, audio/video embeds inside articles, or external webpages you choose to open connect directly to third-party servers governed by their own privacy policies.</p>
+
+      <h2 id="opml">5. OPML Import/Export &amp; System Sharing</h2>
+      <p>Margeon supports importing and exporting standard OPML subscription files and sharing article links through the iOS / iPadOS share sheet. These actions run locally only when initiated by you, and the app never accesses files you did not explicitly select.</p>
+
+      <h2 id="permissions">6. System Permissions &amp; On-Device APIs</h2>
+      <ul>
+        <li><strong>No sensitive device permissions:</strong> Margeon does not request access to your Photos library, Camera, Contacts, Calendar, Microphone, or Location.</li>
+        <li><strong>Privacy Manifest declaration:</strong> As declared in Apple's <code>PrivacyInfo.xcprivacy</code>, Margeon accesses only local <code>UserDefaults</code> (declared reason <code>CA92.1</code>) to persist your app and reading preferences. No personal data is collected, and no data is used for cross-app tracking or device fingerprinting.</li>
+      </ul>
+
+      <h2 id="retention">7. Data Controls, Cache &amp; Uninstallation</h2>
+      <ul>
+        <li><strong>Removing accounts:</strong> Deleting a Local account removes its local subscriptions and cached articles from your device. Deleting a FreshRSS or Feedbin account removes its saved Keychain credentials and local cache on your device without deleting your account or data on the remote server.</li>
+        <li><strong>Clearing cache:</strong> <em>Settings &gt; About &gt; Clear Cache</em> removes temporary web-view cache data only and does not delete your subscriptions or local article database.</li>
+        <li><strong>Uninstalling the app:</strong> Uninstalling Margeon removes the app's local sandbox database and cache, but iOS does not guarantee automatic removal of credentials stored in the System Keychain. To clear saved remote credentials immediately, remove your FreshRSS or Feedbin account inside Margeon before uninstalling.</li>
+      </ul>
+
+      <h2 id="testflight">8. TestFlight Beta Testing Data &amp; Feedback</h2>
+      <p>If you install a pre-release build via Apple TestFlight, Apple may collect crash logs and basic diagnostic information under Apple's TestFlight terms, and any feedback or screenshots you submit are shared with Apple and the developer to troubleshoot issues. Margeon itself includes no third-party analytics or tracking SDKs in either beta or release builds and never uploads your subscriptions, article content, or Keychain credentials.</p>
+
+      <h2 id="contact">9. Contact &amp; Policy Updates</h2>
+      <p>If you have questions, feedback, or privacy inquiries regarding Margeon, please contact the developer through the public channels below:</p>
+      <ul>
+        <li>Developer GitHub Profile: <a href="https://github.com/xy464193" rel="noopener noreferrer">https://github.com/xy464193</a></li>
+        <li>Support Page: <a href="../../support/">https://xy464193.github.io/margeon/support/</a></li>
+      </ul>
+      <p class="note">If Margeon's functionality or applicable laws change, we will update this Privacy Policy on this page and revise the effective date at the top.</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <p>Margeon（页边） · <a href="../../">Overview</a> · <a href="../../support/">Support</a> · <a href="../zh-CN/" lang="zh-CN">简体中文版</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="页边 - Margeon 隐私政策（简体中文）：说明设备本地存储、系统钥匙串凭据保护、RSS 网络请求、FreshRSS / Feedbin 同步及数据管理方式。">
+  <title>隐私政策（中文） · 页边 - Margeon</title>
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <link rel="alternate" hreflang="zh-CN" href="./">
+  <link rel="alternate" hreflang="en" href="../en-US/">
+</head>
+<body>
+  <header class="site-head">
+    <div class="shell">
+      <a class="brand" href="../../">Margeon <small>页边</small></a>
+      <nav class="nav">
+        <a href="../../">产品首页</a>
+        <a href="../../support/">支持</a>
+        <a href="./" aria-current="page">中文</a>
+        <a href="../en-US/" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">Privacy Policy · 简体中文</div>
+      <h1>隐私政策</h1>
+      <p class="lead">我们重视您对订阅源、阅读记录与账户凭据的完全控制权。本政策说明「页边（Margeon）」在设备本地存储、RSS 订阅刷新以及可选远端阅读服务同步中的信息处理方式。</p>
+      <p class="meta">生效日期：2026 年 12 月 24 日</p>
+    </section>
+
+    <article class="paper">
+      <div class="toc">
+        <strong>目录</strong>
+        <ul>
+          <li><a href="#scope">1. 适用范围与基本原则</a></li>
+          <li><a href="#local">2. 设备本地存储与凭据保护</a></li>
+          <li><a href="#network">3. 订阅源网络请求与可选远端同步</a></li>
+          <li><a href="#web-assets">4. 本地排版与外部网页内容</a></li>
+          <li><a href="#opml">5. OPML 导入导出与系统分享</a></li>
+          <li><a href="#permissions">6. 系统权限与本地系统接口</a></li>
+          <li><a href="#retention">7. 数据管理、缓存清理与卸载说明</a></li>
+          <li><a href="#testflight">8. TestFlight Beta 测试数据与反馈</a></li>
+          <li><a href="#contact">9. 联系方式与政策更新</a></li>
+        </ul>
+      </div>
+
+      <h2 id="scope">1. 适用范围与基本原则</h2>
+      <p>本隐私政策适用于 iPhone 与 iPad 平台上的「页边（Margeon）」应用程序。</p>
+      <p><strong>零第三方追踪、不设自有数据采集服务器：</strong>Margeon 采用纯原生 Swift 与 SwiftUI 构建，未集成任何第三方广告 SDK、行为分析组件、跨应用追踪工具或第三方崩溃上报服务；开发者不运营用于收集您订阅列表、文章内容或阅读记录的服务器，应用也不使用 iCloud 或 CloudKit 上传您的阅读数据。您的订阅与阅读数据默认仅保存在设备本地，仅在刷新订阅源、加载文章引用的远程媒体或连接您自行配置的远端阅读服务时发生直接网络通信。</p>
+
+      <h2 id="local">2. 设备本地存储与凭据保护</h2>
+      <ul>
+        <li><strong>本地阅读数据库：</strong>您的订阅源列表、文件夹分类、已缓存的文章标题与正文、已读/未读/收藏/稍后读状态、文章阅读进度，以及外观主题与字体排印等偏好设置，均保存在您设备上的应用本地沙箱存储中。</li>
+        <li><strong>系统钥匙串（Keychain）保护：</strong>当您主动添加 FreshRSS 或 Feedbin 远端账户时，您的登录密码或 API 认证令牌仅保存在 iOS / iPadOS 系统钥匙串（Keychain）中，不会写入普通配置文件，也不会上传至开发者。</li>
+      </ul>
+
+      <h2 id="network">3. 订阅源网络请求与可选远端同步</h2>
+      <ul>
+        <li><strong>直连订阅源服务器：</strong>刷新本地订阅源或加载文章中的远程图片、音视频时，设备会直接向对应网站或媒体服务器发起请求。目标服务器会按标准网络协议接收您的设备 IP 地址、请求网址及基础客户端请求头信息。</li>
+        <li><strong>HTTPS 传输建议：</strong>为兼容传统订阅源及外部文章内容，应用在网页内容加载中允许按源地址访问网络；请注意普通 HTTP 请求缺少传输层加密，建议优先订阅提供 HTTPS 的信息源。</li>
+        <li><strong>FreshRSS 与 Feedbin 同步（可选）：</strong>仅在您主动配置远端账户后，应用才会与您指定的 FreshRSS 服务器或 Feedbin 官方接口交换认证凭据、订阅分类及阅读状态。强烈建议为自建 FreshRSS 服务启用有效的 HTTPS 加密连接。</li>
+      </ul>
+
+      <h2 id="web-assets">4. 本地排版与外部网页内容</h2>
+      <p>文章 HTML 净化、版式整理与排版渲染均在设备本地完成，无需向外部脚本 CDN 发送请求。但当文章正文引用远程图片、音频、视频，或您主动在应用内/系统浏览器打开原文网页时，设备会直接连接相应的第三方网站，并受该网站的隐私政策约束。</p>
+
+      <h2 id="opml">5. OPML 导入导出与系统分享</h2>
+      <p>应用支持导入和导出标准 OPML 订阅列表文件，以及通过系统分享面板分享文章链接。这些操作仅在您主动触发时由系统文件选择器或分享面板在设备端完成，应用不会在后台读取您未选择的其他文件。</p>
+
+      <h2 id="permissions">6. 系统权限与本地系统接口</h2>
+      <ul>
+        <li><strong>不申请敏感系统权限：</strong>Margeon 不申请访问您的照片图库、相机、通讯录、日历、麦克风或位置信息。</li>
+        <li><strong>隐私清单声明（Privacy Manifest）：</strong>应用仅访问本地 <code>UserDefaults</code> 接口（Apple 申报原因代码 <code>CA92.1</code>）用于保存您的界面与阅读偏好设置，不收集任何个人数据，亦不用于跨应用追踪或设备指纹识别。</li>
+      </ul>
+
+      <h2 id="retention">7. 数据管理、缓存清理与卸载说明</h2>
+      <ul>
+        <li><strong>删除账户：</strong>在应用内移除本地账户会删除该账户在设备本地保存的订阅与文章数据；移除 FreshRSS 或 Feedbin 账户会清除本机保存的钥匙串凭据与文章缓存，但不会注销或删除远端服务器上的账户及数据。</li>
+        <li><strong>清理缓存：</strong>「设置 → 关于 → 清理缓存」仅清除应用内网页视图的临时缓存，不会删除您的本地订阅列表与文章数据库。</li>
+        <li><strong>卸载应用：</strong>从设备卸载 Margeon 会移除本地应用沙箱数据库与缓存，但 iOS 系统不保证在卸载时自动清除已写入系统钥匙串（Keychain）的远端凭据。如需立即清除已保存的远端凭据，建议在卸载前先于应用内删除对应的 FreshRSS 或 Feedbin 账户。</li>
+      </ul>
+
+      <h2 id="testflight">8. TestFlight Beta 测试数据与反馈</h2>
+      <p>若您通过 Apple TestFlight 使用预发布测试版本，Apple 可能会依据 TestFlight 服务条款收集崩溃日志与基础设备诊断信息，且您主动提交的测试反馈或截图会提供给 Apple 与开发者用于排查问题。Margeon 应用本身在测试版与正式版中均不包含第三方统计或追踪 SDK，也不会主动上报您的订阅源列表、文章内容或钥匙串凭据。</p>
+
+      <h2 id="contact">9. 联系方式与政策更新</h2>
+      <p>如您对本隐私政策有任何疑问、建议或反馈，请通过以下公开渠道联系开发者：</p>
+      <ul>
+        <li>开发者 GitHub 主页：<a href="https://github.com/xy464193" rel="noopener noreferrer">https://github.com/xy464193</a></li>
+        <li>应用技术支持页面：<a href="../../support/">https://xy464193.github.io/margeon/support/</a></li>
+      </ul>
+      <p class="note">若未来因功能更新或适用法律法规变化需要调整本隐私政策，我们将在此页面发布更新后的版本，并同步更新顶部的生效日期。</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <p>页边 - Margeon · <a href="../../">产品首页</a> · <a href="../../support/">技术支持</a> · <a href="../en-US/" lang="en">English Version</a></p>
+    </div>
+  </footer>
+</body>
+</html>

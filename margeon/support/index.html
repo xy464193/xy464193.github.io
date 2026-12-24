@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Margeon（页边）技术支持、常见问题与反馈渠道">
+  <title>技术支持 · Support · Margeon</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="shell">
+      <a class="brand" href="../">Margeon <small>页边</small></a>
+      <nav class="nav">
+        <a href="../">产品首页</a>
+        <a href="./" aria-current="page">支持 / Support</a>
+        <a href="../privacy/zh-CN/">中文隐私</a>
+        <a href="../privacy/en-US/" lang="en">Privacy (EN)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">Technical Support · 技术支持</div>
+      <h1>使用帮助与技术支持</h1>
+      <p class="lead">本页汇总 Margeon（页边）关于本地订阅、FreshRSS / Feedbin 连接、数据与缓存管理及问题反馈渠道的说明。</p>
+    </section>
+
+    <article class="paper">
+      <div class="toc">
+        <strong>目录 · Contents</strong>
+        <ul>
+          <li><a href="#quickstart">1. 快速开始（无需注册账号）</a></li>
+          <li><a href="#remote-sync">2. 连接 FreshRSS 与 Feedbin</a></li>
+          <li><a href="#cache-delete">3. 清理缓存、删除账户与卸载说明</a></li>
+          <li><a href="#en-support">4. English Support Summary</a></li>
+          <li><a href="#contact">5. 联系与问题反馈 · Contact</a></li>
+        </ul>
+      </div>
+
+      <h2 id="quickstart">1. 快速开始（无需注册第三方账号）</h2>
+      <ul>
+        <li>首次打开 Margeon 后，可在引导页直接选择<strong>本地订阅（Local Subscriptions）</strong>，无需注册任何云端账号即可在 iPhone 或 iPad 上添加 RSS / Atom 订阅源。</li>
+        <li>已有订阅列表的用户可通过标准 <strong>OPML</strong> 文件批量导入或导出本地订阅源。</li>
+        <li><strong>传输安全提示：</strong>建议优先订阅提供 HTTPS 加密连接的 RSS / Atom 地址，以保护传输过程中的隐私与内容完整性。</li>
+      </ul>
+
+      <h2 id="remote-sync">2. 连接 FreshRSS 与 Feedbin</h2>
+      <ul>
+        <li><strong>FreshRSS：</strong>请先在您的 FreshRSS 服务端启用 API 访问并设置独立的 API 密码。添加账户时只需填写服务器地址（应用会自动规范化为 <code>https://.../api/greader.php</code>）、用户名与 API 密码即可开始渐进同步。强烈建议为自建 FreshRSS 配置有效的 HTTPS 证书。</li>
+        <li><strong>Feedbin：</strong>输入 Feedbin 账户邮箱与密码即可通过官方 HTTPS 接口同步文件夹、未读、星标及稍后读状态。</li>
+      </ul>
+
+      <h2 id="cache-delete">3. 清理缓存、删除账户与卸载说明</h2>
+      <ul>
+        <li><strong>清理缓存：</strong>「设置 → 关于 → 清理缓存」仅清理内置阅读器网页视图的临时缓存，不会删除本地订阅源或已保存的文章数据库。</li>
+        <li><strong>删除账户：</strong>在账户设置中删除远端账户会移除本机保存的钥匙串凭据与文章缓存，但不会影响远端服务器上的账户及数据；删除最后一个账户后，应用会自动回到初始引导页。</li>
+        <li><strong>卸载应用提示：</strong>卸载应用会清除设备上的本地应用沙箱数据，但 iOS 系统不保证自动删除已写入系统钥匙串（Keychain）的远端凭据。如需立即清除已保存的凭据，建议卸载前先在应用内删除对应的 FreshRSS 或 Feedbin 账户。</li>
+      </ul>
+
+      <h2 id="en-support" lang="en">4. English Support Summary</h2>
+      <p lang="en"><strong>Local Feeds &amp; OPML:</strong> Choose <em>Local Subscriptions</em> on launch to add RSS/Atom feeds or import/export standard OPML files directly on your iPhone or iPad—no third-party account required. Prefer HTTPS feed URLs whenever available.</p>
+      <p lang="en"><strong>FreshRSS &amp; Feedbin:</strong> Connect your self-hosted FreshRSS server (with API access enabled; Margeon automatically normalizes the server URL to <code>/api/greader.php</code>) or your Feedbin account to progressively sync folders, feeds, unread items, stars, and read-later lists. Always use HTTPS for remote endpoints.</p>
+      <p lang="en"><strong>Data, Cache &amp; Uninstallation:</strong> <em>Settings &gt; About &gt; Clear Cache</em> clears temporary reader web-view cache only. Removing a remote account clears local credentials and cached articles without modifying your remote server. Because iOS does not guarantee automatic Keychain cleanup on app removal, delete remote accounts inside Margeon before uninstalling if you want saved credentials cleared immediately.</p>
+
+      <h2 id="contact">5. 联系与问题反馈 · Contact</h2>
+      <p>如需提交错误报告、功能建议或隐私咨询，请通过开发者公开主页联系我们：</p>
+      <ul>
+        <li>开发者 GitHub 主页：<a href="https://github.com/xy464193" rel="noopener noreferrer">https://github.com/xy464193</a></li>
+      </ul>
+      <p class="quiet">提示：提交问题反馈时请注明您的设备型号、iOS / iPadOS 系统版本及 Margeon 版本号，切勿在公开反馈中粘贴账号密码或私有订阅令牌。</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <p>Margeon（页边） · <a href="../">产品首页</a> · <a href="../privacy/zh-CN/">中文隐私政策</a> · <a href="../privacy/en-US/" lang="en">Privacy Policy</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -4,20 +4,18 @@
 
 ## 目录结构
 
-- `index.html`：应用总入口主页（汇总 Clavier、Pageswell 等已上架/待上架应用）
+- `index.html`：应用总入口主页（汇总 Clavier、Margeon 等已上架/待上架应用）
 - `assets/site.css`：全站统一样式表
 - `.nojekyll`：禁用默认 Jekyll 处理
 - `clavier/`：Clavier（讯输入法）独立二级目录
   - `clavier/index.html`：产品简介与开源语料致谢
   - `clavier/privacy/zh-CN/index.html`：中文隐私政策
   - `clavier/privacy/en-US/index.html`：英文隐私政策
-- `pageswell/`：Pageswell（页汐 / 頁汐）独立二级目录
-  - `pageswell/index.html`
-  - `pageswell/privacy/zh-Hans/index.html`
-  - `pageswell/privacy/zh-Hant/index.html`
-  - `pageswell/privacy/en-US/index.html`
-  - `pageswell/support/index.html`
-  - `pageswell/source/index.html`
+- `margeon/`：Margeon（页边）独立二级目录
+  - `margeon/index.html`：产品简介与功能说明
+  - `margeon/privacy/zh-CN/index.html`：中文隐私政策
+  - `margeon/privacy/en-US/index.html`：英文隐私政策
+  - `margeon/support/index.html`：技术支持与常见问题
 - `privacy/`：历史旧路径兼容跳转页（自动跳转至 `/clavier/privacy/...`，避免旧版安装包访问 404）
 
 ## 公开地址约定
@@ -28,8 +26,10 @@
 - Clavier 主页：`https://xy464193.github.io/clavier/`
 - Clavier 隐私政策（中文）：`https://xy464193.github.io/clavier/privacy/zh-CN/`
 - Clavier 隐私政策（英文）：`https://xy464193.github.io/clavier/privacy/en-US/`
-- Pageswell 主页：`https://xy464193.github.io/pageswell/`
-- Pageswell 隐私政策：`https://xy464193.github.io/pageswell/privacy/zh-Hans/`、`.../zh-Hant/`、`.../en-US/`
+- Margeon 主页：`https://xy464193.github.io/margeon/`
+- Margeon 隐私政策（中文）：`https://xy464193.github.io/margeon/privacy/zh-CN/`
+- Margeon 隐私政策（英文）：`https://xy464193.github.io/margeon/privacy/en-US/`
+- Margeon 技术支持：`https://xy464193.github.io/margeon/support/`
 
 ## 部署方式
 
