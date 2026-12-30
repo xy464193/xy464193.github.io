@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="素期（Saisel）隱私權政策（繁體中文）：說明裝置本地儲存、選用 Apple iCloud 私有同步、唯讀行事曆／提醒事項匯入、本地通知與即時動態及資料管理方式。">
+  <title>隱私權政策（繁體中文） · 素期 - Saisel</title>
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <link rel="alternate" hreflang="zh-CN" href="../zh-CN/">
+  <link rel="alternate" hreflang="zh-TW" href="../zh-TW/">
+  <link rel="alternate" hreflang="en" href="../en-US/">
+  <link rel="alternate" hreflang="ja" href="../ja-JP/">
+</head>
+<body>
+  <header class="site-head">
+    <div class="shell">
+      <a class="brand" href="../../">Saisel <small>素期</small></a>
+      <nav class="nav">
+        <a href="../../">產品首頁</a>
+        <a href="../../support/">技術支援</a>
+        <a href="../zh-CN/" lang="zh-CN">简中</a>
+        <a href="./" aria-current="page">繁中</a>
+        <a href="../en-US/" lang="en">EN</a>
+        <a href="../ja-JP/" lang="ja">日本語</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">Privacy Policy · 繁體中文</div>
+      <h1>隱私權政策</h1>
+      <p class="lead">素期（Saisel）是一款本地優先的倒數日與輕量待辦應用程式。我們不需要註冊帳號、不含廣告與第三方追蹤 SDK，亦不維運蒐集您資料的伺服器。本政策說明素期如何處理您的本地資料與系統權限。</p>
+      <p class="meta">生效日期：2026 年 12 月 30 日</p>
+    </section>
+
+    <article class="paper">
+      <div class="toc">
+        <strong>目錄</strong>
+        <ul>
+          <li><a href="#scope">1. 適用範圍與基本原則</a></li>
+          <li><a href="#local">2. 裝置本地儲存與 App Group 容器</a></li>
+          <li><a href="#icloud">3. 選用 iCloud 同步（CloudKit 私有資料庫）</a></li>
+          <li><a href="#permissions">4. 選用系統權限與本地介面</a></li>
+          <li><a href="#export">5. 手動備份與匯出</a></li>
+          <li><a href="#retention">6. 資料控制與刪除</a></li>
+          <li><a href="#children">7. 兒童隱私</a></li>
+          <li><a href="#testflight">8. TestFlight Beta 測試資料與回饋</a></li>
+          <li><a href="#contact">9. 聯絡方式與政策修訂</a></li>
+        </ul>
+      </div>
+
+      <h2 id="scope">1. 適用範圍與基本原則</h2>
+      <p>本隱私權政策適用於 iOS 平台上的「素期（Saisel）」應用程式（包含主應用程式、主畫面與鎖定畫面小工具及即時動態擴充功能）。</p>
+      <p><strong>零帳號、零廣告、零第三方追蹤：</strong>素期不要求註冊帳號，未整合任何廣告聯播網、行為分析 SDK、跨應用程式追蹤工具或第三方當機回報服務，亦不會出售、出租或向第三方分享您的任何資訊。開發者不維運任何儲存您倒數日或待辦資料的自有伺服器。</p>
+      <h2 id="local">2. 裝置本地儲存與 App Group 容器</h2>
+      <ul>
+      <li><strong>本地資料庫：</strong>您建立的所有倒數日、關聯清單、待辦事項、農曆日期、圖示與提醒設定，皆儲存在裝置本地的 SQLite 資料庫中。</li>
+      <li><strong>應用程式專屬共享容器：</strong>本地資料存放於素期專屬的 iOS App Group 容器（<code>group.com.xyhux.saisel</code>），僅用於素期主應用程式與素期內建小工具及即時動態之間共享顯示資料，任何第三方應用程式皆無法存取。</li>
+      </ul>
+      <h2 id="icloud">3. 選用 iCloud 同步（CloudKit 私有資料庫）</h2>
+      <p>若您主動開啟 iCloud 同步，素期將透過 Apple 提供的 CloudKit 私有資料庫（<code>iCloud.com.xyhux.saisel</code>）在登入相同 Apple 帳號的裝置間同步資料。</p>
+      <p>同步資料僅儲存於您的個人 iCloud 帳號中，受 Apple 隱私權政策規範。開發者無法檢視、存取、解密或復原您私有 iCloud 容器中的任何內容。</p>
+      <h2 id="permissions">4. 選用系統權限與本地介面</h2>
+      <p>素期僅於您主動使用相關功能時，才會請求以下 iOS 系統權限：</p>
+      <ul>
+      <li><strong>行事曆與提醒事項（EventKit，唯讀）：</strong>僅在您主動綁定假日行事曆以計算工作日，或執行一次性匯入系統行事曆／提醒事項時讀取。所有讀取與轉換均 100% 於裝置本地完成，絕不上傳至任何伺服器，亦不會修改您原有的系統行事曆或提醒事項。</li>
+      <li><strong>通知與即時動態（Live Activities）：</strong>用於在本地依您設定的時間排程倒數日與待辦提醒，或在鎖定畫面與動態島顯示置頂倒數。所有通知皆於裝置本地排程，不使用遠端推播伺服器。</li>
+      <li><strong>不申請無關敏感權限：</strong>素期不申請存取您的位置、相機、照片圖庫、麥克風或聯絡人。</li>
+      </ul>
+      <h2 id="export">5. 手動備份與匯出</h2>
+      <p>素期支援您手動匯出本地 JSON 備份檔案。匯出操作僅於您主動觸發時透過系統分享面板完成，檔案僅儲存或傳送至您明確指定的位置。</p>
+      <h2 id="retention">6. 資料控制與刪除</h2>
+      <ul>
+      <li><strong>應用程式內刪除：</strong>在應用程式內刪除倒數日或待辦會立即移除本地紀錄；若已開啟 iCloud 同步，刪除操作亦會同步至您的個人 iCloud 私有資料庫。</li>
+      <li><strong>移除安裝與清理：</strong>自裝置移除素期會清除裝置上的所有本地資料。您亦可隨時前往 iOS「設定 → Apple 帳號 → iCloud」管理或刪除素期的 iCloud 儲存資料。</li>
+      </ul>
+      <h2 id="children">7. 兒童隱私</h2>
+      <p>素期不會刻意蒐集包含未滿 13 歲（或您所在司法管轄區適用年齡以下）兒童在內之任何使用者的個人資料。</p>
+      <h2 id="testflight">8. TestFlight Beta 測試資料與回饋</h2>
+      <p>若您透過 Apple TestFlight 使用預先發布測試版本，Apple 可能會依據 TestFlight 服務條款蒐集當機紀錄與基本診斷資訊，且您主動提交的測試回饋或截圖會提供給 Apple 與開發者用於排查問題。素期應用程式本身在測試版與正式版中皆不含第三方分析或追蹤 SDK。</p>
+      <h2 id="contact">9. 聯絡方式與政策修訂</h2>
+      <p>若您對本隱私權政策有任何疑問或建議，請透過以下公開管道聯絡開發者：</p>
+      <ul>
+      <li>開發者 GitHub 主頁：<a href="https://github.com/xy464193" rel="noopener noreferrer">https://github.com/xy464193</a></li>
+      <li>應用程式技術支援頁面：<a href="../../support/">https://xy464193.github.io/saisel/support/</a></li>
+      </ul>
+      <p class="note">若因功能更新或適用法規變更需要修訂本隱私權政策，我們將在此頁面公布修訂後的版本，並同步更新頂部的生效日期。</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <p>素期 - Saisel · <a href="../../">產品首頁</a> · <a href="../../support/">技術支援</a> · <a href="../zh-CN/" lang="zh-CN">简体中文</a> · <a href="../en-US/" lang="en">English</a> · <a href="../ja-JP/" lang="ja">日本語</a></p>
+    </div>
+  </footer>
+</body>
+</html>

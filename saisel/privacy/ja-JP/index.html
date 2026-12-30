@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Saisel プライバシーポリシー（日本語）：端末内 SQLite 保存、オプションの Apple iCloud プライベート同期、読み取り専用 EventKit インポート、ローカル通知とライブアクティビティについて説明します。">
+  <title>プライバシーポリシー · Saisel</title>
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <link rel="alternate" hreflang="zh-CN" href="../zh-CN/">
+  <link rel="alternate" hreflang="zh-TW" href="../zh-TW/">
+  <link rel="alternate" hreflang="en" href="../en-US/">
+  <link rel="alternate" hreflang="ja" href="../ja-JP/">
+</head>
+<body>
+  <header class="site-head">
+    <div class="shell">
+      <a class="brand" href="../../">Saisel <small>素期</small></a>
+      <nav class="nav">
+        <a href="../../">概要</a>
+        <a href="../../support/">サポート</a>
+        <a href="../zh-CN/" lang="zh-CN">简中</a>
+        <a href="../zh-TW/" lang="zh-TW">繁中</a>
+        <a href="../en-US/" lang="en">EN</a>
+        <a href="./" aria-current="page">日本語</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">Privacy Policy · 日本語</div>
+      <h1>プライバシーポリシー</h1>
+      <p class="lead">Saisel はローカルファーストのカウントダウン＆軽量 To-Do アプリです。アカウント登録は不要で、広告・サードパーティ製トラッキング SDK を一切含まず、お客様の予定やタスクを保存する独自サーバーも運用していません。本ポリシーでは端末内データと権限の取り扱いについて説明します。</p>
+      <p class="meta">発効日：2026年12月30日</p>
+    </section>
+
+    <article class="paper">
+      <div class="toc">
+        <strong>目次</strong>
+        <ul>
+          <li><a href="#scope">1. 適用範囲と基本方針</a></li>
+          <li><a href="#local">2. 端末内ローカル保存と App Group コンテナ</a></li>
+          <li><a href="#icloud">3. オプションの iCloud 同期（CloudKit プライベートデータベース）</a></li>
+          <li><a href="#permissions">4. オプションのシステム権限</a></li>
+          <li><a href="#export">5. 手動バックアップとエクスポート</a></li>
+          <li><a href="#retention">6. データの管理と削除</a></li>
+          <li><a href="#children">7. お子様のプライバシー</a></li>
+          <li><a href="#testflight">8. TestFlight ベータ版のデータとフィードバック</a></li>
+          <li><a href="#contact">9. お問い合わせとポリシー改定</a></li>
+        </ul>
+      </div>
+
+      <h2 id="scope">1. 適用範囲と基本方針</h2>
+      <p>本プライバシーポリシーは、iOS 向けアプリケーション「<strong>Saisel</strong>」（本体アプリ、ホーム画面・ロック画面ウィジェットおよびライブアクティビティ拡張を含む）に適用されます。</p>
+      <p><strong>アカウント不要・広告なし・第三者トラッキングなし：</strong>Saisel はユーザー登録を求めず、広告ネットワーク、行動分析 SDK、アプリ間トラッキング技術、または第三者のクラッシュ収集 SDK を一切組み込んでいません。ユーザーデータを販売・貸与・共有することはなく、開発者がお客様の予定やタスクを保存するサーバーを運用することもありません。</p>
+      <h2 id="local">2. 端末内ローカル保存と App Group コンテナ</h2>
+      <ul>
+      <li><strong>ローカルデータベース：</strong>作成したカウントダウン、チェックリスト、To-Do、旧暦の日付、アイコン、リマインダー設定はすべて端末内の SQLite データベースに保存されます。</li>
+      <li><strong>専用 App Group コンテナ：</strong>ローカルデータは Saisel 専用の iOS App Group コンテナ（<code>group.com.xyhux.saisel</code>）に保管され、Saisel 本体と内蔵ウィジェットおよびライブアクティビティ間での表示共有にのみ使用されます。第三者アプリからアクセスされることはありません。</li>
+      </ul>
+      <h2 id="icloud">3. オプションの iCloud 同期（CloudKit プライベートデータベース）</h2>
+      <p>iCloud 同期を有効にした場合、Saisel は Apple の CloudKit プライベートデータベース（<code>iCloud.com.xyhux.saisel</code>）を使用して、同じ Apple Account でサインインしたデバイス間でデータを同期します。</p>
+      <p>同期データはお客様ご自身の iCloud アカウント内に保存され、Apple のプライバシーポリシーの対象となります。開発者がプライベート iCloud コンテナの内容を閲覧・取得・復元することはできません。</p>
+      <h2 id="permissions">4. オプションのシステム権限</h2>
+      <p>Saisel は、お客様が該当機能を利用する際のみ以下の iOS 権限をリクエストします。</p>
+      <ul>
+      <li><strong>カレンダー・リマインダー（EventKit・読み取り専用）：</strong>営業日計算のために祝日カレンダーを連携する場合、または Apple カレンダー／リマインダーから一度限りのインポートを行う場合にのみ読み取ります。処理はすべて端末内で完結し、既存のカレンダーやリマインダーを変更したり外部送信したりすることはありません。</li>
+      <li><strong>通知およびライブアクティビティ：</strong>カウントダウンや To-Do のローカル通知、ならびにロック画面・Dynamic Island へのピン留め表示に使用します。通知はすべて端末内でローカルにスケジュールされ、リモートプッシュサーバーは使用しません。</li>
+      <li><strong>不要な権限の非要求：</strong>位置情報、カメラ、写真ライブラリ、マイク、連絡先へのアクセスは要求しません。</li>
+      </ul>
+      <h2 id="export">5. 手動バックアップとエクスポート</h2>
+      <p>Saisel では、標準の iOS 共有シートを通じてローカルの JSON バックアップを手動でエクスポートできます。エクスポートされたファイルは、お客様が明示的に選択した保存先・共有先にのみ送られます。</p>
+      <h2 id="retention">6. データの管理と削除</h2>
+      <ul>
+      <li><strong>アプリ内での削除：</strong>項目を削除すると端末内のローカルデータベースから直ちに削除されます（iCloud 同期が有効な場合は個人の iCloud プライベートデータベースにも反映されます）。</li>
+      <li><strong>アンインストールと iCloud 管理：</strong>アプリを削除すると端末内のローカルデータはすべて消去されます。iCloud の保存データは、iOS の「設定 → Apple Account → iCloud」からいつでも管理・削除できます。</li>
+      </ul>
+      <h2 id="children">7. お子様のプライバシー</h2>
+      <p>Saisel は、13 歳未満（またはお住まいの地域の適用年齢未満）のお子様を含め、いかなるユーザーの個人情報も意図的に収集しません。</p>
+      <h2 id="testflight">8. TestFlight ベータ版のデータとフィードバック</h2>
+      <p>Apple TestFlight 経由でプレリリース版を利用される場合、Apple の TestFlight 利用規約に基づきクラッシュログや基本診断情報が Apple に収集されることがあります。また、お客様が送信したフィードバックやスクリーンショットは不具合調査のため Apple および開発者に共有されます。Saisel 本体にはベータ版・製品版ともに第三者アナリティクスやトラッキング SDK は含まれていません。</p>
+      <h2 id="contact">9. お問い合わせとポリシー改定</h2>
+      <p>本プライバシーポリシーや Saisel のプライバシー保護に関するご質問は、以下の公開窓口よりお問い合わせください。</p>
+      <ul>
+      <li>開発者 GitHub プロフィール：<a href="https://github.com/xy464193" rel="noopener noreferrer">https://github.com/xy464193</a></li>
+      <li>サポートページ：<a href="../../support/">https://xy464193.github.io/saisel/support/</a></li>
+      </ul>
+      <p class="note">機能追加や法令対応に伴い本ポリシーを改定する場合は、本ページにて改定版を公開し、冒頭の発効日を更新します。</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <p>Saisel（素期） · <a href="../../">概要</a> · <a href="../../support/">サポート</a> · <a href="../zh-CN/" lang="zh-CN">简体中文</a> · <a href="../zh-TW/" lang="zh-TW">繁體中文</a> · <a href="../en-US/" lang="en">English</a></p>
+    </div>
+  </footer>
+</body>
+</html>
