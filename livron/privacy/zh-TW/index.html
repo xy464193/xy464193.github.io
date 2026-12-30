@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="素簿（Livron）隱私權政策（繁體中文）：說明裝置本機 SQLite 儲存、可選 Apple iCloud 私有同步、裝置端 OCR 辨識、應用程式鎖與本機通知及資料管理方式。">
+  <title>隱私權政策（繁體中文） · 素簿 - Livron</title>
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <link rel="alternate" hreflang="zh-CN" href="../zh-CN/">
+  <link rel="alternate" hreflang="zh-TW" href="../zh-TW/">
+  <link rel="alternate" hreflang="en" href="../en-US/">
+</head>
+<body>
+  <header class="site-head">
+    <div class="shell">
+      <a class="brand" href="../../">Livron <small>素簿</small></a>
+      <nav class="nav">
+        <a href="../../">產品首頁</a>
+        <a href="../../support/">技術支援</a>
+        <a href="../zh-CN/" lang="zh-CN">简中</a>
+        <a href="./" aria-current="page">繁中</a>
+        <a href="../en-US/" lang="en">EN</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">Privacy Policy · 繁體中文</div>
+      <h1>隱私權政策</h1>
+      <p class="lead">素簿（Livron）是一款隱私優先、本機優先的個人記帳應用程式。我們無需註冊帳號、不含廣告與任何第三方追蹤 SDK，亦不營運蒐集您帳單資料的伺服器。本政策說明素簿如何處理您的本機財務資料與系統權限。</p>
+      <p class="meta">生效日期：2026 年 12 月 30 日</p>
+    </section>
+
+    <article class="paper">
+      <div class="toc">
+        <strong>目錄</strong>
+        <ul>
+          <li><a href="#scope">1. 適用範圍與基本原則</a></li>
+          <li><a href="#local">2. 裝置本機儲存、App Group 與 Keychain</a></li>
+          <li><a href="#icloud">3. 可選 iCloud 同步（CloudKit 私有資料庫）</a></li>
+          <li><a href="#permissions">4. 可選系統權限與裝置端處理</a></li>
+          <li><a href="#export">5. 帳單匯入、備份與開放格式匯出</a></li>
+          <li><a href="#retention">6. 資料控制與刪除</a></li>
+          <li><a href="#children">7. 兒童隱私</a></li>
+          <li><a href="#testflight">8. TestFlight Beta 測試資料與回饋</a></li>
+          <li><a href="#contact">9. 聯絡方式與政策更新</a></li>
+        </ul>
+      </div>
+
+      <h2 id="scope">1. 適用範圍與基本原則</h2>
+      <p>本隱私權政策適用於 iOS 與 iPadOS 平台上的「素簿（Livron）」應用程式（包含主程式、鎖定畫面與控制中心小工具及捷徑 / App Intents 擴充功能）。</p>
+      <p><strong>零帳號、零廣告、零第三方伺服器與零追蹤：</strong>素簿不要求註冊帳號，不接入任何廣告平台、行為分析 SDK、跨應用程式追蹤工具或第三方當機回報服務，亦不會出售、出租或向任何第三方共享您的財務紀錄。開發者不營運任何儲存您帳單資料的自有伺服器。</p>
+
+      <h2 id="local">2. 裝置本機儲存、App Group 與 Keychain</h2>
+      <ul>
+        <li><strong>本機資料庫：</strong>您記錄的所有收支明細、分類、<code>#標籤</code>、預算、商戶記憶規則、固定帳單與貸款攤還計畫皆儲存於裝置本機 SQLite（WAL）資料庫中。</li>
+        <li><strong>應用程式專屬共享容器：</strong>本機資料庫存放於素簿專屬的 iOS App Group 容器（<code>group.com.xyhux.livron</code>），僅供素簿主程式、素簿小工具與您主動觸發的捷徑安全讀寫資料，任何第三方應用程式皆無法存取。</li>
+        <li><strong>系統鑰匙圈（Keychain）：</strong>若您啟用 6 位數本機應用程式密碼，密碼憑證僅安全儲存於 iOS 系統 Keychain 中，不會以明文匯出或離開裝置。</li>
+      </ul>
+
+      <h2 id="icloud">3. 可選 iCloud 同步（CloudKit 私有資料庫）</h2>
+      <p>在開啟「iCloud 私有同步」時，素簿透過 Apple 提供的 CloudKit 私有資料庫（<code>iCloud.com.xyhux.livron</code>）在登入同一 Apple 帳號的裝置間同步帳本資料。您可隨時於應用程式「設定」中關閉此開關，切換為純本機離線模式。</p>
+      <p>同步資料僅儲存於您個人的 iCloud 帳號中，受 Apple 隱私權政策約束。開發者無法檢視、存取、解密或還原您私有 iCloud 容器中的任何帳單內容。</p>
+
+      <h2 id="permissions">4. 可選系統權限與裝置端處理</h2>
+      <p>素簿僅在您主動使用對應功能時請求以下 iOS 系統權限，且所有辨識與解析皆於裝置端本機執行：</p>
+      <ul>
+        <li><strong>相機與照片圖庫（裝置端 OCR 辨識）：</strong>僅在您主動掃描紙本收據或選取付款截圖記帳時使用。文字辨識（Apple Vision）及支援機型上的系統裝置端解析（Apple Foundation Models）皆 100% 於裝置本機完成，圖片與收據內容不會上傳至任何第三方伺服器。</li>
+        <li><strong>Face ID / 生物辨識（LocalAuthentication）：</strong>僅用於本機解鎖應用程式；驗證流程由 iOS 系統獨立完成，素簿無法取得或儲存您的生物特徵資料。</li>
+        <li><strong>本機通知：</strong>用於依您設定的時間觸發日常記帳提醒、待核對帳單彙整提醒及年度利率重定價提醒。所有提醒皆於裝置本機排程，不使用遠端推播伺服器。</li>
+        <li><strong>捷徑（Shortcuts / App Intents）：</strong>僅在您主動執行自行設定的捷徑時，將金額、商戶或截圖傳入素簿並於本機解析入帳。</li>
+        <li><strong>不申請無關敏感權限：</strong>素簿不申請存取您的位置、聯絡人、麥克風或健康資料。</li>
+      </ul>
+
+      <h2 id="export">5. 帳單匯入、備份與開放格式匯出</h2>
+      <p>素簿支援於本機解析您主動選擇的 CSV / XLSX 帳單檔案（不會上傳至任何伺服器），並支援您隨時透過 iOS 系統分享面板手動匯出 JSON 備份、UTF-8 BOM CSV 或 Beancount（<code>.bean</code>）檔案至您明確指定的位置。</p>
+
+      <h2 id="retention">6. 資料控制與刪除</h2>
+      <ul>
+        <li><strong>應用程式內刪除：</strong>刪除單筆帳單或撤銷 CSV 匯入批次會立即更新本機資料庫；若已開啟 iCloud 同步，刪除狀態也會同步至您的個人 iCloud 私有資料庫。</li>
+        <li><strong>移除與清理：</strong>自裝置移除素簿會清除裝置上的全部本機資料。您亦可隨時前往 iOS「設定 → Apple 帳號 → iCloud」管理或刪除素簿的 iCloud 儲存資料。</li>
+      </ul>
+
+      <h2 id="children">7. 兒童隱私</h2>
+      <p>素簿不主動蒐集包含 13 歲以下（或所在司法管轄區規定年齡以下）兒童在內的任何使用者個人資訊。</p>
+
+      <h2 id="testflight">8. TestFlight Beta 測試資料與回饋</h2>
+      <p>若您透過 Apple TestFlight 使用預先發布測試版本，Apple 可能會依據 TestFlight 服務條款蒐集當機紀錄與基礎診斷資訊，且您主動提交的測試回饋或截圖會提供給 Apple 與開發者用於排查問題。素簿本身於測試版與正式版中皆不含第三方分析或追蹤 SDK。</p>
+
+      <h2 id="contact">9. 聯絡方式與政策更新</h2>
+      <p>如您對本隱私權政策有任何疑問或回饋，請透過以下公開管道聯絡開發者：</p>
+      <ul>
+        <li>開發者 GitHub 主頁：<a href="https://github.com/xy464193" rel="noopener noreferrer">https://github.com/xy464193</a></li>
+        <li>應用程式技術支援頁面：<a href="../../support/">https://xy464193.github.io/livron/support/</a></li>
+      </ul>
+      <p class="note">如因功能演進或法令變動需要更新本隱私權政策，我們將於此頁面發布修訂版本，並同步更新頂部的生效日期。</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <p>素簿 - Livron · <a href="../../">產品首頁</a> · <a href="../../support/">技術支援</a> · <a href="../en-US/" lang="en">English</a> · <a href="../zh-CN/" lang="zh-CN">简体中文</a></p>
+    </div>
+  </footer>
+</body>
+</html>

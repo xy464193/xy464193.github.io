@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Livron（素簿）技术支持、常见问题与反馈渠道">
+  <title>技术支持 · Support · Livron</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="shell">
+      <a class="brand" href="../">Livron <small>素簿</small></a>
+      <nav class="nav">
+        <a href="../">产品首页</a>
+        <a href="./" aria-current="page">支持 / Support</a>
+        <a href="../privacy/zh-CN/">中文隐私</a>
+        <a href="../privacy/en-US/" lang="en">Privacy (EN)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">Technical Support · 技术支持</div>
+      <h1>使用帮助与技术支持</h1>
+      <p class="lead">本页汇总 Livron（素簿）关于本地存储与 iCloud 同步、OCR 与快捷指令自动记账、CSV 导入导出、密码锁与数据删除的常见说明。</p>
+    </section>
+
+    <article class="paper">
+      <div class="toc">
+        <strong>目录 · Contents</strong>
+        <ul>
+          <li><a href="#sync">1. 本地存储与 iCloud 同步</a></li>
+          <li><a href="#automation">2. 识图记账（OCR）与快捷指令自动化</a></li>
+          <li><a href="#security">3. 应用锁、小组件与本地提醒</a></li>
+          <li><a href="#backup">4. 账单导入、备份导出与数据删除</a></li>
+          <li><a href="#en-support">5. English Support Summary</a></li>
+          <li><a href="#contact">6. 联系与问题反馈 · Contact</a></li>
+        </ul>
+      </div>
+
+      <h2 id="sync">1. 本地存储与 iCloud 同步</h2>
+      <ul>
+        <li><strong>离线可用：</strong>无需注册账号，所有账单、分类、标签与固定账单规则默认保存在设备本地 SQLite 数据库中，无网络亦可完整使用。</li>
+        <li><strong>iCloud 私有同步：</strong>在「设置」顶部卡片可随时开启或关闭「iCloud 私有同步」。开启后数据仅通过您个人的 Apple iCloud 私有数据库在登录同一 Apple 账户的设备间同步，请确认系统「设置 → Apple 账户 → iCloud」已允许素簿使用 iCloud。</li>
+      </ul>
+
+      <h2 id="automation">2. 识图记账（OCR）与快捷指令自动化</h2>
+      <ul>
+        <li><strong>端侧识图：</strong>在「设置 → 自动化与智能识别」中可使用相机扫描纸质小票或从相册选取支付截图，文字识别与分类匹配 100% 在设备本地完成，不上传任何图片。</li>
+        <li><strong>待核对机制：</strong>通过快捷指令或自动化写入的账单会标记为「待核对」，您可以在「明细 → 待核对」中一键确认或快速补充分类与 <code>#标签</code>。</li>
+      </ul>
+
+      <h2 id="security">3. 应用锁、小组件与本地提醒</h2>
+      <ul>
+        <li><strong>Face ID 与本地密码锁：</strong>可在「设置 → 应用锁」开启 Face ID、6 位本地密码（安全存储于系统 Keychain）以及后台切换模糊保护。</li>
+        <li><strong>小组件与快捷入口：</strong>支持锁屏小组件、iOS 18 控制中心一键记账以及长按桌面图标直达「记一笔 / 扫票据识图」。</li>
+        <li><strong>提醒未弹出排查：</strong>请检查系统「设置 → 通知 → 素簿」是否允许通知，并确认当前未受专注模式过滤。</li>
+      </ul>
+
+      <h2 id="backup">4. 账单导入、备份导出与数据删除</h2>
+      <ul>
+        <li><strong>账单导入与撤销：</strong>支持导入常见 CSV / XLSX 账单文件并在导入前预览去重；若导入有误，可在「设置 → 导入批次与撤销」中一键撤销整批记录。</li>
+        <li><strong>开放格式导出：</strong>随时可在「设置 → 备份与导出」导出完整 JSON 备份，或导出 UTF-8 BOM CSV 与 Beancount（<code>.bean</code>）账本文件。</li>
+        <li><strong>彻底删除数据：</strong>卸载素簿会清除设备上的全部本地数据；若曾开启 iCloud 同步，可前往系统「设置 → Apple 账户 → iCloud」管理或删除素簿的 iCloud 存储数据。</li>
+      </ul>
+
+      <h2 id="en-support" lang="en">5. English Support Summary</h2>
+      <p lang="en"><strong>Local Storage &amp; iCloud Sync:</strong> Livron works 100% offline with no account required. Toggle <em>iCloud Private Sync</em> in Settings to sync across your Apple devices using your personal Apple CloudKit Private Database.</p>
+      <p lang="en"><strong>On-Device OCR &amp; Shortcuts:</strong> Scan paper receipts or import payment screenshots in <em>Settings &gt; Smart Automation</em>. All Vision OCR and rule matching run locally on your device. Auto-logged entries appear under <em>Ledger &gt; Unreviewed</em> for quick confirmation.</p>
+      <p lang="en"><strong>Security, Import &amp; Backup:</strong> Enable Face ID, a 6-digit Keychain passcode, and switcher blur under <em>Settings &gt; App Lock</em>. Import CSV/XLSX statements with one-tap batch undo, or export JSON, UTF-8 BOM CSV, and Beancount (<code>.bean</code>) files anytime. Uninstalling removes all local data, and iCloud storage can be managed in iOS <em>Settings &gt; Apple Account &gt; iCloud</em>.</p>
+
+      <h2 id="contact">6. 联系与问题反馈 · Contact</h2>
+      <p>如需提交错误报告、功能建议或隐私咨询，请通过开发者公开主页联系我们：</p>
+      <ul>
+        <li>开发者 GitHub 主页：<a href="https://github.com/xy464193" rel="noopener noreferrer">https://github.com/xy464193</a></li>
+      </ul>
+      <p class="quiet">提示：提交问题反馈时请注明您的设备型号、iOS / iPadOS 系统版本及素簿（Livron）版本号。</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <p>Livron（素簿） · <a href="../">产品首页</a> · <a href="../privacy/zh-CN/">中文隐私政策</a> · <a href="../privacy/en-US/" lang="en">Privacy Policy</a></p>
+    </div>
+  </footer>
+</body>
+</html>

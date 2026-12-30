@@ -4,7 +4,7 @@
 
 ## 目录结构
 
-- `index.html`：应用总入口主页（汇总 Clavier、Margeon、Saisel 等已上架/待上架应用）
+- `index.html`：应用总入口主页（汇总 Clavier、Margeon、Saisel、Livron 等已上架/待上架应用）
 - `assets/site.css`：全站统一样式表
 - `.nojekyll`：禁用默认 Jekyll 处理
 - `clavier/`：Clavier（讯输入法）独立二级目录
@@ -23,6 +23,12 @@
   - `saisel/privacy/en-US/index.html`：英文隐私政策
   - `saisel/privacy/ja-JP/index.html`：日文隐私政策
   - `saisel/support/index.html`：技术支持与常见问题
+- `livron/`：Livron（素簿）独立二级目录
+  - `livron/index.html`：产品简介与功能说明
+  - `livron/privacy/zh-CN/index.html`：简体中文隐私政策
+  - `livron/privacy/zh-TW/index.html`：繁体中文隐私政策
+  - `livron/privacy/en-US/index.html`：英文隐私政策
+  - `livron/support/index.html`：技术支持与常见问题
 - `privacy/`：历史旧路径兼容跳转页（自动跳转至 `/clavier/privacy/...`，避免旧版安装包访问 404）
 
 ## 公开地址约定
@@ -43,6 +49,11 @@
 - Saisel 隐私政策（英文）：`https://xy464193.github.io/saisel/privacy/en-US/`
 - Saisel 隐私政策（日文）：`https://xy464193.github.io/saisel/privacy/ja-JP/`
 - Saisel 技术支持：`https://xy464193.github.io/saisel/support/`
+- Livron 主页：`https://xy464193.github.io/livron/`
+- Livron 隐私政策（简体中文）：`https://xy464193.github.io/livron/privacy/zh-CN/`
+- Livron 隐私政策（繁体中文）：`https://xy464193.github.io/livron/privacy/zh-TW/`
+- Livron 隐私政策（英文）：`https://xy464193.github.io/livron/privacy/en-US/`
+- Livron 技术支持：`https://xy464193.github.io/livron/support/`
 
 ## 部署方式
 

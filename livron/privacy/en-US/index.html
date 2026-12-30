@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Livron Privacy Policy: on-device SQLite storage, optional Apple iCloud Private Database sync, on-device Vision OCR, Face ID & Keychain lock, local notifications, and data controls.">
+  <title>Privacy Policy · Livron</title>
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <link rel="alternate" hreflang="zh-CN" href="../zh-CN/">
+  <link rel="alternate" hreflang="zh-TW" href="../zh-TW/">
+  <link rel="alternate" hreflang="en" href="../en-US/">
+</head>
+<body>
+  <header class="site-head">
+    <div class="shell">
+      <a class="brand" href="../../">Livron <small>素簿</small></a>
+      <nav class="nav">
+        <a href="../../">Overview</a>
+        <a href="../../support/">Support</a>
+        <a href="../zh-CN/" lang="zh-CN">简中</a>
+        <a href="../zh-TW/" lang="zh-TW">繁中</a>
+        <a href="./" aria-current="page">EN</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">Privacy Policy · English</div>
+      <h1>Privacy Policy</h1>
+      <p class="lead">Livron is a privacy-first, local-first personal bookkeeping app for iOS and iPadOS. We require no accounts, show no ads, include zero third-party tracking SDKs, and operate no servers that store your financial records. This policy explains how Livron handles your on-device data and optional permissions.</p>
+      <p class="meta">Effective Date: December 30, 2026</p>
+    </section>
+
+    <article class="paper">
+      <div class="toc">
+        <strong>Contents</strong>
+        <ul>
+          <li><a href="#scope">1. Scope &amp; Core Principles</a></li>
+          <li><a href="#local">2. On-Device Storage, App Group &amp; Keychain</a></li>
+          <li><a href="#icloud">3. Optional iCloud Sync (CloudKit Private Database)</a></li>
+          <li><a href="#permissions">4. Optional System Permissions &amp; On-Device Processing</a></li>
+          <li><a href="#export">5. Statement Import, Backup &amp; Open Export</a></li>
+          <li><a href="#retention">6. Data Controls &amp; Deletion</a></li>
+          <li><a href="#children">7. Children's Privacy</a></li>
+          <li><a href="#testflight">8. TestFlight Beta Testing Data &amp; Feedback</a></li>
+          <li><a href="#contact">9. Contact &amp; Policy Updates</a></li>
+        </ul>
+      </div>
+
+      <h2 id="scope">1. Scope &amp; Core Principles</h2>
+      <p>This Privacy Policy applies to the <strong>Livron</strong> (<code>素簿</code>) application for iOS and iPadOS, including the main app, Lock Screen &amp; Control Center widgets, and App Intents / Shortcuts extensions.</p>
+      <p><strong>No accounts, no ads, no third-party servers, and no tracking:</strong> Livron does not require sign-up and integrates zero advertising networks, behavioral analytics libraries, cross-app trackers, or third-party crash-reporting SDKs. We do not sell, rent, or share any user data, and the developer operates no backend servers that store your transactions.</p>
+
+      <h2 id="local">2. On-Device Storage, App Group &amp; Keychain</h2>
+      <ul>
+        <li><strong>Local database:</strong> All transactions, categories, <code>#tags</code>, budgets, merchant rules, recurring schedules, and loan amortization records are stored locally on your device in an on-device SQLite (WAL) database.</li>
+        <li><strong>App Group container:</strong> Local data resides inside Livron's private iOS App Group container (<code>group.com.xyhux.livron</code>), used strictly to share data between the main app, Livron widgets, and user-triggered Shortcuts. No third-party app can access this container.</li>
+        <li><strong>iOS Keychain:</strong> If you enable a 6-digit local passcode, it is stored securely in the iOS Keychain and never leaves your device.</li>
+      </ul>
+
+      <h2 id="icloud">3. Optional iCloud Sync (CloudKit Private Database)</h2>
+      <p>When <em>iCloud Private Sync</em> is enabled, Livron syncs your ledger across devices signed into your Apple Account using Apple's CloudKit Private Database (<code>iCloud.com.xyhux.livron</code>). You can turn this off anytime in Settings to remain strictly on-device.</p>
+      <p>Synced records remain inside your personal iCloud account under Apple's Privacy Policy. The developer cannot view, access, decrypt, or recover data stored in your private iCloud container.</p>
+
+      <h2 id="permissions">4. Optional System Permissions &amp; On-Device Processing</h2>
+      <p>Livron requests iOS permissions only when you explicitly use the corresponding feature, and all recognition runs locally on your device:</p>
+      <ul>
+        <li><strong>Camera &amp; Photo Library (On-Device OCR):</strong> Used only when you scan a paper receipt or pick a payment screenshot to log an expense. Text recognition (Apple Vision) and optional system on-device parsing (Apple Foundation Models on supported devices) run 100% locally; images are never uploaded to any third-party server.</li>
+        <li><strong>Face ID / Biometrics (LocalAuthentication):</strong> Used solely to unlock the app locally. Authentication is handled exclusively by iOS; Livron never accesses or stores biometric data.</li>
+        <li><strong>Local Notifications:</strong> Used to trigger your scheduled bookkeeping reminders, unreviewed auto-log digests, and annual rate-reset reminders. All notifications are scheduled locally on your device with no remote push server.</li>
+        <li><strong>Shortcuts &amp; App Intents:</strong> Used only when you run your own Apple Shortcuts to pass amounts, merchants, or screenshots into Livron for local on-device parsing.</li>
+        <li><strong>No unrelated sensitive permissions:</strong> Livron does not request access to your Location, Contacts, Microphone, or Health data.</li>
+      </ul>
+
+      <h2 id="export">5. Statement Import, Backup &amp; Open Export</h2>
+      <p>Livron parses CSV and XLSX statements you choose to import strictly on-device without uploading them anywhere. You can manually export full JSON backups, UTF-8 BOM CSV files, or Beancount (<code>.bean</code>) ledgers anytime via the standard iOS share sheet to destinations you explicitly choose.</p>
+
+      <h2 id="retention">6. Data Controls &amp; Deletion</h2>
+      <ul>
+        <li><strong>In-app deletion:</strong> Deleting transactions or undoing a CSV import batch updates your local database immediately (and propagates deletion to your personal iCloud Private Database when sync is enabled).</li>
+        <li><strong>Uninstalling &amp; iCloud cleanup:</strong> Uninstalling Livron deletes all local app data from your device. You can manage or remove Livron's iCloud storage anytime in iOS <em>Settings &gt; Apple Account &gt; iCloud</em>.</li>
+      </ul>
+
+      <h2 id="children">7. Children's Privacy</h2>
+      <p>Livron does not knowingly collect personal information from anyone, including children under the age of 13 (or the applicable age in your jurisdiction).</p>
+
+      <h2 id="testflight">8. TestFlight Beta Testing Data &amp; Feedback</h2>
+      <p>If you install a pre-release build via Apple TestFlight, Apple may collect crash logs and basic diagnostic data under Apple's TestFlight terms, and any feedback or screenshots you submit are shared with Apple and the developer for troubleshooting. Livron itself includes zero third-party analytics or tracking SDKs in both beta and release builds.</p>
+
+      <h2 id="contact">9. Contact &amp; Policy Updates</h2>
+      <p>If you have questions, feedback, or privacy inquiries regarding Livron, please reach out via the public channels below:</p>
+      <ul>
+        <li>Developer GitHub Profile: <a href="https://github.com/xy464193" rel="noopener noreferrer">https://github.com/xy464193</a></li>
+        <li>Support Page: <a href="../../support/">https://xy464193.github.io/livron/support/</a></li>
+      </ul>
+      <p class="note">If Livron's features or applicable laws change, we will publish the revised Privacy Policy on this page and update the effective date at the top.</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <p>Livron（素簿） · <a href="../../">Overview</a> · <a href="../../support/">Support</a> · <a href="../zh-CN/" lang="zh-CN">简体中文</a> · <a href="../zh-TW/" lang="zh-TW">繁體中文</a></p>
+    </div>
+  </footer>
+</body>
+</html>
